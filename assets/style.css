@@ -179,7 +179,7 @@ legend small{font-weight:400;color:var(--muted)}
 /* v3: photos */
 .logo-img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--orange)}
 .hero-quote{border-left:0;padding:0;display:grid;gap:18px}
-.hero-photo img{display:block;width:100%;max-width:340px;aspect-ratio:650/1050;max-height:440px;object-fit:cover;object-position:top;border-radius:18px;border:3px solid rgba(255,122,26,.7);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.hero-photo img{display:block;width:100%;max-width:340px;aspect-ratio:4/5;max-height:460px;object-fit:cover;object-position:top;border-radius:18px;border:3px solid rgba(255,122,26,.7);box-shadow:0 20px 50px rgba(0,0,0,.35)}
 .hero-quote blockquote{border-left:4px solid var(--orange);padding-left:18px;font-size:19px}
 .hero-quote figcaption{padding-left:22px;margin-top:-8px}
 .answer-box.who{display:flex;gap:24px;align-items:center}
