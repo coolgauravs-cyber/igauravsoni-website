@@ -231,3 +231,7 @@ legend small{font-weight:400;color:var(--muted)}
 .epd{font-size:14px;color:var(--muted)}
 .epn{font-weight:700;color:var(--orange);font-size:22px}
 @media (max-width:640px){.ep{grid-template-columns:28px 1fr}.ep img{display:none}.chapters{columns:1}}
+.game-band{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:64px;padding:40px!important;border-radius:20px;background:linear-gradient(135deg,#fff1dd,#ffd9b0);border:1px solid #f3c58f}
+.game-band h2{color:#7a2e0e}
+.game-art img{width:100%;border-radius:14px;display:block;box-shadow:0 14px 36px rgba(122,46,14,.25)}
+@media (max-width:860px){.game-band{grid-template-columns:1fr;padding:26px!important}}
