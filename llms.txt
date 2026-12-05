@@ -12,6 +12,23 @@
 - [The click is no longer the scoreboard](https://igauravsoni.com/perspectives/the-click-is-no-longer-the-scoreboard/): AI answers now resolve many questions before anyone clicks. Brands that keep measuring success only in sessions will misread what is happening to them.
 - [Be the source, not the summary](https://igauravsoni.com/perspectives/be-the-source-not-the-summary/): AI tools are very good at summarising what everyone already says. The content that still earns citations is the content that adds something new.
 
+## Articles
+- [Website Traffic Is Declining Even When Rankings Haven't Changed. Here's What's Really Happening.](https://igauravsoni.com/perspectives/website-traffic-declining-rankings-unchanged/): Rankings stable, impressions up, clicks down: why the Great Decoupling is happening, which sites are still growing, and the new SEO playbook for AI search.
+- [AI-Generated Content: Good or Bad?](https://igauravsoni.com/perspectives/ai-generated-content-good-or-bad/): A deep look at AI-generated content: the real benefits, the trust crisis, case studies of what goes wrong, what search engines reward, and why Human + AI wins.
+- [Stop Trying to Replace People with AI](https://igauravsoni.com/perspectives/stop-trying-to-replace-people-with-ai/): The most expensive mistake businesses are making with AI: chasing headcount cuts instead of building smarter teams. The AI paradox and what winning companies do instead.
+- [AI Mode Is Becoming a Discovery Engine](https://igauravsoni.com/perspectives/ai-mode-is-becoming-a-discovery-engine/): What SEOs and brands should learn from Google's AI shopping ecosystem — AI Mode, Lens, Circle to Search and Virtual Try-On — and the rise of visual SEO.
+- [SEO's New Problem: Your Brand Is Visible in AI, But AI May Still Be Getting You Wrong](https://igauravsoni.com/perspectives/brand-visible-in-ai-but-described-wrong/): AI visibility is not AI accuracy. Why ChatGPT, Gemini and AI Overviews misrepresent brands, and the representation-management workflow SEO teams need now.
+- [Google Just Clarified the Future of AI Search. The Story Is Bigger Than "SEO Still Matters"](https://igauravsoni.com/perspectives/google-clarified-future-of-ai-search/): Google's guidance on AI Overviews and AI Mode says the foundations remain — but query fan-out, RAG, non-commodity content and agentic search change how visibility works.
+
+## Video series
+- [How AI Search Picks Sources](https://igauravsoni.com/videos/series/ai-search-citations/): How Google AI Overviews, AI Mode, ChatGPT and Gemini choose which websites to cite and recommend — and how to become one of them.
+- [AI Visibility Audits](https://igauravsoni.com/videos/series/ai-visibility-audits/): Step-by-step frameworks to test what AI says about your brand, check whether AI can crawl your site, and score your AI-search readiness.
+- [Traffic in the AI Era](https://igauravsoni.com/videos/series/traffic-in-the-ai-era/): Where the clicks went: zero-click search, AI Overviews, ChatGPT referrals, Google Discover and how to measure branded vs non-branded traffic.
+- [Google Updates Explained](https://igauravsoni.com/videos/series/google-updates/): Core updates, ranking explanations, Search Console changes and new Google guidance — what was confirmed and what to do about it.
+- [SEO Fundamentals](https://igauravsoni.com/videos/series/seo-fundamentals/): The basics that still power every AI answer: how Google Search works, YouTube SEO, and how local search is changing.
+- [Weekly SEO & AI Search Recaps](https://igauravsoni.com/videos/series/weekly-seo-recaps/): Short roundups of the week's most important Google, Bing and AI search changes.
+- [AI and the Future](https://igauravsoni.com/videos/series/ai-and-the-future/): Bigger-picture explainers on AI agents and how AI is changing work and security.
+
 ## Free tools
 - [AI Crawler robots.txt Generator](https://igauravsoni.com/tools/ai-crawler-robots-txt-generator/): Choose which search and AI bots can crawl your site and get a ready-to-paste robots.txt.
 - [Schema Markup Generator](https://igauravsoni.com/tools/schema-markup-generator/): Create JSON-LD for FAQPage, Person, Organization or Article without writing code.
