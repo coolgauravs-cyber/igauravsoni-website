@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://igauravsoni.com/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/learn/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/learn/glossary/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/perspectives/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/learn/what-is-aeo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/learn/what-is-geo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/learn/seo-vs-aeo-vs-geo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/perspectives/the-click-is-no-longer-the-scoreboard/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/perspectives/be-the-source-not-the-summary/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/ai-crawler-robots-txt-generator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/schema-markup-generator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/llms-txt-generator/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/answer-readiness-checker/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://igauravsoni.com/tools/serp-snippet-preview/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://igauravsoni.com/about/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://igauravsoni.com/insights/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://igauravsoni.com/insights/what-is-aeo/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://igauravsoni.com/insights/what-is-geo/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://igauravsoni.com/insights/seo-vs-aeo-vs-geo/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://igauravsoni.com/talks/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://igauravsoni.com/contact/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
