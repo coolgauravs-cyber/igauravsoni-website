@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact Gaurav Soni — Book a Call</title>
 <meta name="description" content="Get in touch with Gaurav Soni, SEO, AEO and GEO strategist in Ahmedabad, India: book a discovery call on Topmate or message on LinkedIn.">
 <link rel="canonical" href="https://igauravsoni.com/contact/">
@@ -51,17 +53,18 @@
 <input type="hidden" name="subject" value="New message from igauravsoni.com">
 <input type="hidden" name="from_name" value="igauravsoni.com contact form">
 <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<label>Your name<input name="name" required autocomplete="name"></label>
-<label>Your email<input name="email" type="email" required autocomplete="email"></label>
+<label>Your name<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>Your email<input name="email" type="email" required maxlength="200" autocomplete="email"></label>
 <label>What's it about?<select name="topic"><option>AEO / GEO / AI search visibility</option><option>SEO or technical SEO</option><option>Speaking, workshop or podcast</option><option>Collaboration or content</option><option>Something else</option></select></label>
-<label>Message<textarea name="message" rows="6" required></textarea></label>
+<label>Message<textarea name="message" rows="6" required minlength="10" maxlength="5000"></textarea></label>
 <button class="btn" type="submit">Send message</button>
 <p id="cf-status" class="small-note" role="status"></p>
+<p class="small-note">Your message is delivered by Web3Forms. See <a href="/privacy/">Privacy</a>.</p>
 </form>
 <script>
 document.getElementById('cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,s=document.getElementById('cf-status'),btn=f.querySelector('button');btn.disabled=true;s.textContent='Sending…';
 try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json();
-if(j.success){f.reset();s.textContent='Thanks — your message has been sent. I'll reply by email.';s.className='small-note ok'}else throw new Error(j.message)}catch(err){s.textContent='Sorry, that didn't send. Please try again or message me on LinkedIn.';s.className='small-note bad'}btn.disabled=false});
+if(j.success){f.reset();s.textContent='Thanks — your message has been sent. I will reply by email.';s.className='small-note ok'}else throw new Error(j.message)}catch(err){s.textContent='Sorry, that did not send. Please try again or message me on LinkedIn.';s.className='small-note bad'}btn.disabled=false});
 </script>
 <aside class="prose"><h2>Other ways to connect</h2><ul class="contact-list">
 <li><strong>Book a call:</strong> <a href="https://topmate.io/igauravsoni" rel="noopener">topmate.io/igauravsoni</a></li>
@@ -73,7 +76,7 @@ if(j.success){f.reset();s.textContent='Thanks — your message has been sent. I'
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
-<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
+<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>
 </body>

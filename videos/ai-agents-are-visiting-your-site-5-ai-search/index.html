@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>AI Agents Are Visiting Your Site: 5 AI Search Changes This Week | Gaurav Soni</title>
 <meta name="description" content="AI agents are visiting your website, Google&#x27;s AI Mode is booking home services and showing more ads, and Google wants more data from server-side tags. Here…">
 <link rel="canonical" href="https://igauravsoni.com/videos/ai-agents-are-visiting-your-site-5-ai-search/">
@@ -58,14 +60,14 @@
 <div class="wrap narrow"><div class="vgrid three"><a class="vcard" href="/videos/october-2026-seo-recap-6-google-and-ai-search/"><span class="vthumb"><img src="https://i.ytimg.com/vi/d0pRvjCMYc0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vdur">4:27</span><span class="vplay" aria-hidden="true">▶</span></span><span class="tag">Weekly SEO &amp; AI Search Recaps</span><h3>October 2026 SEO Recap: 6 Google &amp; AI Search Changes to Know</h3><span class="vmeta">3 November 2026</span></a><a class="vcard" href="/videos/6-seo-changes-this-week-php-503-chrome-http/"><span class="vthumb"><img src="https://i.ytimg.com/vi/eFaYF_SPYGw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vdur">4:16</span><span class="vplay" aria-hidden="true">▶</span></span><span class="tag">Weekly SEO &amp; AI Search Recaps</span><h3>6 SEO Changes This Week: PHP 503, Chrome HTTP Warnings, AI Overviews at 88% &amp; More</h3><span class="vmeta">26 October 2026</span></a><a class="vcard" href="/videos/new-seo-updates-you-need-to-know-bing-ai/"><span class="vthumb"><img src="https://i.ytimg.com/vi/VUo74oQ5AW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vdur">2:10</span><span class="vplay" aria-hidden="true">▶</span></span><span class="tag">Weekly SEO &amp; AI Search Recaps</span><h3>New SEO Updates You Need to Know: Bing AI, Google &amp; Local SEO</h3><span class="vmeta">20 October 2026</span></a></div></div>
 <script>
 document.querySelectorAll('.lite-yt').forEach(p=>{p.addEventListener('click',()=>play(p,0))});
-function play(p,t){p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+p.dataset.id+'?autoplay=1&rel=0&start='+t+'" title="'+p.dataset.title+'" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';p.classList.add('on')}
+function play(p,t){const id=p.dataset.id;if(!/^[\w-]{11}$/.test(id))return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&start='+(parseInt(t,10)||0);f.title=p.dataset.title||'YouTube video';f.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';p.replaceChildren(f);p.classList.add('on')}
 document.querySelectorAll('[data-t]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const p=document.querySelector('.lite-yt');play(p,+a.dataset.t);p.scrollIntoView({behavior:'smooth',block:'center'})}));
 </script>
 
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
-<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
+<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>
 </body>
