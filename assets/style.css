@@ -1,4 +1,8 @@
-:root{--navy:#0b1530;--navy2:#13224a;--ink:#1a2238;--muted:#5a6480;--line:#e3e7f0;--bg:#f7f8fc;--orange:#ff7a1a;--orange-d:#d95f00;--r:14px}
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-latin-700-normal.woff2) format("woff2")}
+:root{--orange-t:#b8470a;--navy:#0b1530;--navy2:#13224a;--ink:#1a2238;--muted:#5a6480;--line:#e3e7f0;--bg:#f7f8fc;--orange:#ff7a1a;--orange-d:#d95f00;--r:14px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:17px}
@@ -235,3 +239,11 @@ legend small{font-weight:400;color:var(--muted)}
 .game-band h2{color:#7a2e0e}
 .game-art img{width:100%;border-radius:14px;display:block;box-shadow:0 14px 36px rgba(122,46,14,.25)}
 @media (max-width:860px){.game-band{grid-template-columns:1fr;padding:26px!important}}
+/* v5: contrast — darker orange for small text on light backgrounds */
+.eyebrow{color:var(--orange-t)}
+.hero .eyebrow,.dark-band .eyebrow,.tool-out .eyebrow{color:var(--orange)}
+.tag{color:#9a3a07}
+a,.more{color:#b8470a}
+.hero a:not(.btn),.site-footer a{color:#fff}
+.step span:last-child,.sub,.page-head .lead,.vmeta,.byline,.crumbs,.crumbs a,.card p,.tile p,.epd,.ep small{color:#4a5370}
+.chapters a span{color:#b8470a}
