@@ -247,3 +247,14 @@ a,.more{color:#b8470a}
 .hero a:not(.btn),.site-footer a{color:#fff}
 .step span:last-child,.sub,.page-head .lead,.vmeta,.byline,.crumbs,.crumbs a,.card p,.tile p,.epd,.ep small{color:#4a5370}
 .chapters a span{color:#b8470a}
+/* v6: testimonials */
+.tq-band{padding-top:56px}
+.tq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.tq{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.tq:before{content:"\201C";position:absolute;top:-6px;left:16px;font-size:64px;line-height:1;color:var(--orange);font-family:Georgia,serif}
+.tq blockquote{margin:10px 0 14px}.tq blockquote p{margin:0;font-size:15.5px;line-height:1.6;color:var(--ink)}
+.tq figcaption{display:flex;gap:12px;align-items:center}
+.tq-av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--orange);display:grid;place-items:center;font-weight:700;font-size:14px}
+.tq figcaption strong{display:block;color:var(--navy);font-size:15px}.tq figcaption small{color:#4a5370;font-size:13px}
+.tq-list{display:grid;gap:16px;margin:18px 0 8px}
+.tq-band .small-note{margin-top:14px}

@@ -36,6 +36,15 @@
 - [Answer-Readiness Checker](https://igauravsoni.com/tools/answer-readiness-checker/): Paste a section of content and see how easy it is for AI tools to quote as an answer.
 - [SERP Snippet Preview](https://igauravsoni.com/tools/serp-snippet-preview/): Preview how your title and meta description may look in Google, with length checks.
 
+## What colleagues say
+- Janet Seet Ling Low (worked with Gaurav on different teams, February 2026): "convert abstract and technical concepts into practical recommendations"
+- Susan Connelly (managed Gaurav directly, April 2025): "highly skilled in determining the right SEO strategy"
+- Elmer Boutin (managed Gaurav directly, January 2026): "He's sharp, knows his stuff and gets things done efficiently."
+- Courtney Hines (worked with Gaurav on different teams, April 2020): "extremely knowledgeable about technical SEO"
+- Elise Mun (worked with Gaurav on different teams, April 2020): "a creative problem solver"
+- Kelly Kavanaugh (worked with Gaurav on different teams, April 2020): "extremely knowledgeable in all aspects of SEO"
+- Rachel Alvarado (worked with Gaurav on different teams, April 2020): "a strong project manager for technical projects"
+
 ## Side project
 - [Ahmedabad Explore: The City of Secrets](https://igauravsoni.com/ahmedabad/): free 3D browser game by Gaurav Soni set in Ahmedabad's old city
 
