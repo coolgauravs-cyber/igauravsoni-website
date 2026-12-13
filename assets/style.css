@@ -256,5 +256,7 @@ a,.more{color:#b8470a}
 .tq figcaption{display:flex;gap:12px;align-items:center}
 .tq-av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--orange);display:grid;place-items:center;font-weight:700;font-size:14px}
 .tq figcaption strong{display:block;color:var(--navy);font-size:15px}.tq figcaption small{color:#4a5370;font-size:13px}
+.tq figcaption strong a{color:inherit;text-decoration:none}.tq figcaption strong a:hover,.tq figcaption strong a:focus-visible{text-decoration:underline;color:var(--orange)}
+.tq-li{color:#0a66c2;font-weight:500;text-decoration:none;white-space:nowrap}.tq-li:hover,.tq-li:focus-visible{text-decoration:underline}
 .tq-list{display:grid;gap:16px;margin:18px 0 8px}
 .tq-band .small-note{margin-top:14px}
