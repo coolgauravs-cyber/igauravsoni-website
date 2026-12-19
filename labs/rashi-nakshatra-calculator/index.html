@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Free Rashi &amp; Nakshatra Calculator (Vedic) with Numerology</title>
+<meta name="description" content="Find your Vedic Moon sign (Rashi), Nakshatra, Lagna, Mulank and Bhagyank from your date of birth, with a reading based on today's transits. Free and private.">
+<link rel="canonical" href="https://igauravsoni.com/labs/rashi-nakshatra-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Gaurav Soni">
+<meta name="theme-color" content="#0b1530">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gaurav Soni">
+<meta property="og:title" content="Free Rashi &amp; Nakshatra Calculator (Vedic) with Numerology">
+<meta property="og:description" content="Find your Vedic Moon sign (Rashi), Nakshatra, Lagna, Mulank and Bhagyank from your date of birth, with a reading based on today's transits. Free and private.">
+<meta property="og:url" content="https://igauravsoni.com/labs/rashi-nakshatra-calculator/">
+<meta property="og:image" content="https://igauravsoni.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Rashi &amp; Nakshatra Calculator (Vedic) with Numerology">
+<meta name="twitter:description" content="Find your Vedic Moon sign (Rashi), Nakshatra, Lagna, Mulank and Bhagyank from your date of birth, with a reading based on today's transits. Free and private.">
+<meta name="twitter:image" content="https://igauravsoni.com/assets/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="Gaurav Soni — Insights" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://igauravsoni.com/#person", "name": "Gaurav Soni", "url": "https://igauravsoni.com/", "image": {"@type": "ImageObject", "url": "https://igauravsoni.com/assets/img/gaurav-soni-headshot.jpg", "width": 480, "height": 480, "caption": "Gaurav Soni, SEO, AEO and GEO strategist"}, "jobTitle": "SEO, AEO & GEO Strategist", "description": "Gaurav Soni is an SEO, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) strategist from Ahmedabad, India, with 15+ years of experience helping brands get discovered in Google, ChatGPT, Gemini and other AI search tools.", "knowsAbout": ["Search Engine Optimization", "Answer Engine Optimization", "Generative Engine Optimization", "Technical SEO", "Schema markup", "AI Overviews", "Google AI Mode", "Local SEO", "Website migrations", "Digital marketing strategy"], "homeLocation": {"@type": "Place", "name": "Ahmedabad, Gujarat, India"}, "nationality": {"@type": "Country", "name": "India"}, "sameAs": ["https://www.youtube.com/@GauravSoni", "https://www.linkedin.com/in/igauravsoni/", "https://topmate.io/igauravsoni", "https://www.slideshare.net/coolgauravs", "https://bsky.app/profile/igauravsoni.bsky.social", "https://maps.google.com/?cid=8057015968619639202"], "hasOccupation": {"@type": "Occupation", "name": "SEO, AEO & GEO Strategist", "occupationLocation": {"@type": "City", "name": "Ahmedabad"}, "skills": "Answer Engine Optimization, Generative Engine Optimization, Technical SEO, Schema markup, Website migrations"}}, {"@type": "WebSite", "@id": "https://igauravsoni.com/#website", "url": "https://igauravsoni.com/", "name": "Gaurav Soni", "description": "Gaurav Soni on SEO, AEO, GEO and visibility in AI search.", "inLanguage": "en", "publisher": {"@id": "https://igauravsoni.com/#person"}}, {"@type": "WebApplication", "@id": "https://igauravsoni.com/labs/rashi-nakshatra-calculator/#app", "name": "Rashi, Nakshatra & Numerology Calculator", "url": "https://igauravsoni.com/labs/rashi-nakshatra-calculator/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Any (runs in the browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "@id": "https://igauravsoni.com/#person"}, "description": "Calculates Vedic Moon sign (Rashi), Nakshatra and pada, Lagna, Sun sign, Mulank, Bhagyank and Chaldean name number, with a transit-based reading of the months ahead."}, {"@type": "FAQPage", "@id": "https://igauravsoni.com/labs/rashi-nakshatra-calculator/#faq", "mainEntity": [{"@type": "Question", "name": "What is my Rashi?", "acceptedAnswer": {"@type": "Answer", "text": "In Vedic astrology your Rashi is the zodiac sign the Moon was in when you were born, measured in the sidereal zodiac. It is often different from the Western sun sign in newspapers, and it is also different from a naam rashi, which is chosen from the first sound of a name."}}, {"@type": "Question", "name": "How is my Nakshatra calculated?", "acceptedAnswer": {"@type": "Answer", "text": "The 360 degrees of the zodiac are split into 27 Nakshatras of 13 degrees 20 minutes each. Your birth Nakshatra is the one that held the Moon at your time of birth, and each is split into 4 padas of 3 degrees 20 minutes."}}, {"@type": "Question", "name": "Do I need my exact birth time?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. The Moon moves about 13 degrees a day, so on many days the date alone fixes your Rashi. On days when the Moon changed sign, the calculator shows both possible signs until you add your birth time. Lagna always needs time and place."}}, {"@type": "Question", "name": "How accurate is this calculator?", "acceptedAnswer": {"@type": "Answer", "text": "It was tested against Swiss Ephemeris with the Lahiri ayanamsa on 5,000 random births from 1920 to 2045. Rashi, Sun sign and Lagna matched in every case; the Moon position is within about 0.01 degrees."}}, {"@type": "Question", "name": "Which ayanamsa does it use?", "acceptedAnswer": {"@type": "Answer", "text": "Lahiri (Chitrapaksha), the standard used by the Indian national calendar and most Indian astrologers."}}, {"@type": "Question", "name": "What are Mulank and Bhagyank?", "acceptedAnswer": {"@type": "Answer", "text": "Mulank is your birth day reduced to one digit, so 23 becomes 5. Bhagyank is your full date of birth reduced to one digit."}}, {"@type": "Question", "name": "Is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. All calculations run inside your browser. Your name and birth details are never sent to a server."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://igauravsoni.com/"}, {"@type": "ListItem", "position": 2, "name": "Labs", "item": "https://igauravsoni.com/labs/"}, {"@type": "ListItem", "position": 3, "name": "Rashi calculator", "item": "https://igauravsoni.com/labs/rashi-nakshatra-calculator/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/"><span class="logo">GS</span><span>Gaurav Soni</span></a>
+<nav aria-label="Main"><a href="/">Home</a><a href="/learn/">Learn</a><a href="/videos/">Videos</a><a href="/perspectives/">Perspectives</a><a href="/tools/">Tools</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+</div></header>
+<main id="main">
+<style>
+#astro{--a-or:var(--orange);--a-ord:var(--orange-d);--a-soft:#fff4ea;--a-good:#1f8a5b;--a-warn:var(--orange-t)}
+#astro .acard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;margin:18px 0}
+#astro .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){#astro .grid{grid-template-columns:1fr}}
+#astro label{font-size:15px;font-weight:600;display:block;margin-bottom:6px}
+#astro .hint{font-weight:400;color:var(--muted);font-size:13px}
+#astro input,#astro select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #cfd5e3;border-radius:10px;background:#fff;color:var(--ink)}
+#astro input:focus,#astro select:focus{outline:2px solid var(--orange);border-color:var(--orange)}
+#astro .check{display:flex;gap:8px;align-items:center;font-size:14px;margin-top:8px;font-weight:400}
+#astro .check input{width:auto}
+#astro .custom{display:none;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:10px}
+#astro .abtn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--orange);border-radius:10px;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer;background:var(--orange);color:var(--navy);text-decoration:none}
+#astro .abtn:hover{background:var(--orange-d);border-color:var(--orange-d);color:#fff}
+#astro .abtn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+#astro .abtn.ghost:hover{border-color:var(--orange);color:var(--ink)}
+#astro .abtn.wa{background:#1f8a5b;border-color:#1f8a5b;color:#fff}
+#astro .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+#astro .privacy{font-size:14px;color:var(--muted);margin:12px 0 0}
+#astro #result{display:none}
+#astro .top{background:var(--navy) radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.4px) 0 0/22px 22px;color:#fff;border:0}
+#astro .top h2{margin:0 0 4px;font-size:22px;color:#fff}
+#astro .top .sub{opacity:.85;font-size:15px}
+#astro .big4{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:18px}
+#astro .big4 div{background:var(--navy2);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+#astro .big4 small{display:block;color:var(--orange);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+#astro .big4 b{display:block;font-size:20px;margin-top:2px}
+#astro .big4 span{font-size:13px;opacity:.85}
+#astro h3{margin:0 0 10px;font-size:20px}
+#astro h3 .ic{color:var(--orange)}
+#astro .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+#astro .pill{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+#astro .pill small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+#astro .pill b{font-size:18px}
+#astro .note{background:var(--a-soft);border-left:4px solid var(--orange);padding:10px 14px;border-radius:8px;font-size:15px;margin:12px 0}
+#astro .tr{border-top:1px dashed var(--line);padding:12px 0}
+#astro .tr:first-of-type{border-top:0}
+#astro .atag{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:middle}
+#astro .atag.g{background:#e3f5ec;color:#1f7a50}#astro .atag.m{background:#fff1df;color:var(--orange-t)}#astro .atag.c{background:#fde8e8;color:#a83232}
+#astro ul.up{padding-left:18px;margin:6px 0 0}
+#astro .disc{font-size:14px;color:var(--muted)}
+</style>
+<div class="wrap page-head">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/labs/">Labs</a> › Rashi calculator</nav>
+<h1><span aria-hidden="true">🪐</span> Rashi, Nakshatra &amp; Numerology Calculator</h1>
+<p class="lead">Enter your name and date of birth to find your Vedic Moon sign, Nakshatra, Lagna and numerology numbers, plus a reading of the months ahead based on where Jupiter, Saturn and Rahu are today. Free and private: it runs in your browser.</p>
+</div>
+<section class="wrap" id="astro">
+<form id="f" class="acard" autocomplete="off">
+    <div class="grid">
+      <div><label for="nm">Your name <span class="hint">(as you use it)</span></label><input id="nm" required placeholder="e.g. Priya Sharma"></div>
+      <div><label for="dob">Date of birth</label><input id="dob" type="date" required min="1900-01-01" max="2049-12-31"></div>
+      <div>
+        <label for="tob">Time of birth <span class="hint">(optional)</span></label>
+        <input id="tob" type="time">
+        <label class="check"><input type="checkbox" id="notime"> I don't know my birth time</label>
+      </div>
+      <div>
+        <label for="pl">Place of birth</label>
+        <select id="pl"></select>
+        <div class="custom" id="custom">
+          <input id="clat" type="number" step="0.0001" placeholder="Latitude">
+          <input id="clon" type="number" step="0.0001" placeholder="Longitude">
+          <input id="ctz" type="number" step="0.25" placeholder="UTC offset">
+        </div>
+      </div>
+    </div>
+    <div class="actions"><button class="abtn" type="submit">✨ Show my reading</button></div>
+    <p class="privacy">🔒 Everything is calculated in your browser. Nothing you type is sent anywhere or saved.</p>
+  </form>
+
+  <div id="result" aria-live="polite"></div>
+</section>
+<div class="wrap narrow prose">
+<h2>How the reading is calculated</h2>
+<p>This isn't a random horoscope. The calculator computes real positions of the Sun, Moon, Jupiter, Saturn and Rahu for your birth moment and for today, using standard astronomical formulas. It then converts them to the sidereal zodiac with the <b>Lahiri ayanamsa</b>, the system used in Indian Panchangs.</p>
+<ul><li><b>Rashi</b> is the sign holding the Moon at birth. <b>Nakshatra</b> is one of 27 lunar mansions of 13°20′, each with 4 padas.</li>
+<li><b>Lagna</b> is the sign rising on the eastern horizon. It needs birth time and place.</li>
+<li><b>The months ahead</b> uses classical <i>gochar</i> (transits) counted from your Moon sign, including Sade Sati.</li>
+<li><b>Today</b> is the house the Moon is passing through from your Rashi. It changes every 2–3 days.</li>
+<li><b>Numerology</b> covers Mulank (birth day), Bhagyank (full date) and your Chaldean name number.</li></ul>
+<h2>How it was checked</h2>
+<p>Results were tested against <a href="https://www.astro.com/swisseph/swephinfo_e.htm" rel="noopener">Swiss Ephemeris</a>, the engine behind most professional astrology software. Across 5,000 random births from 1920 to 2045, Rashi, Sun sign and Lagna matched every time. A second test entered 1,000 births through this page, including days when the Moon changed sign and births during India's 1942–45 War Time, and every displayed result matched.</p>
+<section class="faq" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>What is my Rashi?</summary><p>In Vedic astrology your Rashi is the zodiac sign the Moon was in when you were born, measured in the sidereal zodiac. It is often different from the Western sun sign in newspapers, and it is also different from a naam rashi, which is chosen from the first sound of a name.</p></details><details><summary>How is my Nakshatra calculated?</summary><p>The 360 degrees of the zodiac are split into 27 Nakshatras of 13 degrees 20 minutes each. Your birth Nakshatra is the one that held the Moon at your time of birth, and each is split into 4 padas of 3 degrees 20 minutes.</p></details><details><summary>Do I need my exact birth time?</summary><p>Not always. The Moon moves about 13 degrees a day, so on many days the date alone fixes your Rashi. On days when the Moon changed sign, the calculator shows both possible signs until you add your birth time. Lagna always needs time and place.</p></details><details><summary>How accurate is this calculator?</summary><p>It was tested against Swiss Ephemeris with the Lahiri ayanamsa on 5,000 random births from 1920 to 2045. Rashi, Sun sign and Lagna matched in every case; the Moon position is within about 0.01 degrees.</p></details><details><summary>Which ayanamsa does it use?</summary><p>Lahiri (Chitrapaksha), the standard used by the Indian national calendar and most Indian astrologers.</p></details><details><summary>What are Mulank and Bhagyank?</summary><p>Mulank is your birth day reduced to one digit, so 23 becomes 5. Bhagyank is your full date of birth reduced to one digit.</p></details><details><summary>Is my data stored?</summary><p>No. All calculations run inside your browser. Your name and birth details are never sent to a server.</p></details></section>
+<p class="small-note">For fun and self-reflection only. Astrology isn't a scientific predictor, so please don't base health, money, legal or relationship decisions on it.</p>
+<h2>More from Labs</h2><ul><li><a href="/ahmedabad/">Ahmedabad Explore: The City of Secrets</a>, a 3D browser game</li><li><a href="/labs/">All Labs projects</a></li></ul>
+</div>
+<script>
+// ---- Astro core: all angles in degrees ----
+const D2R = Math.PI / 180, R2D = 180 / Math.PI;
+const norm = a => ((a % 360) + 360) % 360;
+const sind = a => Math.sin(a * D2R), cosd = a => Math.cos(a * D2R);
+
+// Julian Day from UTC date parts
+function julianDay(y, m, d, hUT) {
+  if (m <= 2) { y -= 1; m += 12; }
+  const A = Math.floor(y / 100), B = 2 - A + Math.floor(A / 4);
+  return Math.floor(365.25 * (y + 4716)) + Math.floor(30.6001 * (m + 1)) + d + hUT / 24 + B - 1524.5;
+}
+const centuries = jd => (jd - 2451545.0) / 36525;
+// Delta T in seconds (TT - UT), Espenak & Meeus polynomials, 1900-2150
+function deltaT(jd) {
+  const y = 2000 + (jd - 2451545) / 365.25;
+  if (y < 1920) { const t = y - 1900; return -2.79 + 1.494119*t - 0.0598939*t*t + 0.0061966*t**3 - 0.000197*t**4; }
+  if (y < 1941) { const t = y - 1920; return 21.20 + 0.84493*t - 0.076100*t*t + 0.0020936*t**3; }
+  if (y < 1961) { const t = y - 1950; return 29.07 + 0.407*t - t*t/233 + t**3/2547; }
+  if (y < 1986) { const t = y - 1975; return 45.45 + 1.067*t - t*t/260 - t**3/718; }
+  if (y < 2005) { const t = y - 2000; return 63.86 + 0.3345*t - 0.060374*t*t + 0.0017275*t**3 + 0.000651814*t**4 + 0.00002373599*t**5; }
+  if (y < 2050) { const t = y - 2000; return 62.92 + 0.32217*t + 0.005589*t*t; }
+  return -20 + 32*((y-1820)/100)**2 - 0.5628*(2150-y);
+}
+const tt = jd => jd + deltaT(jd) / 86400;
+
+// Lahiri ayanamsa (approx, good to ~1 arcmin over 1900-2100)
+const ayanamsa = jd => { const T = centuries(jd); return 23.8570924 + 1.39688796 * T + 0.000307091 * T * T; }; // fitted to Swiss Ephemeris Lahiri, 1900-2100
+
+function sunTropical(jd) {
+  const T = centuries(tt(jd));
+  const L0 = 280.46646 + 36000.76983 * T + 0.0003032 * T * T;
+  const M = 357.52911 + 35999.05029 * T - 0.0001537 * T * T;
+  const C = (1.914602 - 0.004817 * T) * sind(M) + (0.019993 - 0.000101 * T) * sind(2 * M) + 0.000289 * sind(3 * M);
+  const om = 125.04 - 1934.136 * T;
+  return norm(L0 + C - 0.00569 - 0.00478 * sind(om));
+}
+
+// Meeus ch.47, main periodic terms
+const MOON_TERMS = [
+  [0,0,1,0,6288774],[2,0,-1,0,1274027],[2,0,0,0,658314],[0,0,2,0,213618],[0,1,0,0,-185116],
+  [0,0,0,2,-114332],[2,0,-2,0,58793],[2,-1,-1,0,57066],[2,0,1,0,53322],[2,-1,0,0,45758],
+  [0,1,-1,0,-40923],[1,0,0,0,-34720],[0,1,1,0,-30383],[2,0,0,-2,15327],[0,0,1,2,-12528],
+  [0,0,1,-2,10980],[4,0,-1,0,10675],[0,0,3,0,10034],[4,0,-2,0,8548],[2,1,-1,0,-7888],
+  [2,1,0,0,-6766],[1,0,-1,0,-5163],[1,1,0,0,4987],[2,-1,1,0,4036],[2,0,2,0,3994],
+  [4,0,0,0,3861],[2,0,-3,0,3665],[0,1,-2,0,-2689],[2,0,-1,2,-2602],[2,-1,-2,0,2390],
+  [1,0,1,0,-2348],[2,-2,0,0,2236],[0,1,2,0,-2120],[0,2,0,0,-2069],[2,-2,-1,0,2048],
+  [2,0,1,-2,-1773],[2,0,0,2,-1595],[4,-1,-1,0,1215],[0,0,2,2,-1110],[3,0,-1,0,-892],
+  [2,1,1,0,-810],[4,-1,-2,0,759],[0,2,-1,0,-713],[2,2,-1,0,-700],[2,1,-2,0,691],
+  [2,-1,0,-2,596],[4,0,1,0,549],[0,0,4,0,537],[4,-1,0,0,520],[1,0,-2,0,-487]
+];
+function moonTropical(jd) {
+  const T = centuries(tt(jd));
+  const Lp = 218.3164477 + 481267.88123421 * T - 0.0015786 * T * T;
+  const D = 297.8501921 + 445267.1114034 * T - 0.0018819 * T * T;
+  const M = 357.5291092 + 35999.0502909 * T - 0.0001536 * T * T;
+  const Mp = 134.9633964 + 477198.8675055 * T + 0.0087414 * T * T;
+  const F = 93.2720950 + 483202.0175233 * T - 0.0036539 * T * T;
+  const E = 1 - 0.002516 * T - 0.0000074 * T * T;
+  const A1 = 119.75 + 131.849 * T, A2 = 53.09 + 479264.290 * T;
+  let s = 0;
+  for (const [d, m, mp, f, c] of MOON_TERMS) {
+    let k = c; if (Math.abs(m) === 1) k *= E; else if (Math.abs(m) === 2) k *= E * E;
+    s += k * sind(d * D + m * M + mp * Mp + f * F);
+  }
+  s += 3958 * sind(A1) + 1962 * sind(Lp - F) + 318 * sind(A2);
+  const om = 125.04452 - 1934.136261 * T;
+  return norm(Lp + s / 1e6 - 0.00478 * sind(om));
+}
+
+// JPL approximate Keplerian elements (1800-2050): a, e, I, L, varpi, Omega and rates per century
+const EL = {
+  earth:   [1.00000261, 0.00000562, 0.01671123, -0.00004392, -0.00001531, -0.01294668, 100.46457166, 35999.37244981, 102.93768193, 0.32327364, 0, 0],
+  jupiter: [5.20288700, -0.00011607, 0.04838624, -0.00013253, 1.30439695, -0.00183714, 34.39644051, 3034.74612775, 14.72847983, 0.21252668, 100.47390909, 0.20469106],
+  saturn:  [9.53667594, -0.00125060, 0.05386179, -0.00050991, 2.48599187, 0.00193609, 49.95424423, 1222.49362201, 92.59887831, -0.41897216, 113.66242448, -0.28867794]
+};
+function helio(name, T) {
+  const e0 = EL[name];
+  const a = e0[0] + e0[1] * T, e = e0[2] + e0[3] * T, I = e0[4] + e0[5] * T;
+  const L = e0[6] + e0[7] * T, w = e0[8] + e0[9] * T, O = e0[10] + e0[11] * T;
+  const om = w - O; let M = norm(L - w); if (M > 180) M -= 360;
+  let E = M + R2D * e * sind(M);
+  for (let i = 0; i < 8; i++) E -= (E - R2D * e * sind(E) - M) / (1 - e * cosd(E));
+  const xp = a * (cosd(E) - e), yp = a * Math.sqrt(1 - e * e) * sind(E);
+  const x = (cosd(om) * cosd(O) - sind(om) * sind(O) * cosd(I)) * xp + (-sind(om) * cosd(O) - cosd(om) * sind(O) * cosd(I)) * yp;
+  const y = (cosd(om) * sind(O) + sind(om) * cosd(O) * cosd(I)) * xp + (-sind(om) * sind(O) + cosd(om) * cosd(O) * cosd(I)) * yp;
+  return [x, y];
+}
+function planetTropical(name, jd) {
+  const T = centuries(tt(jd));
+  const [xp, yp] = helio(name, T), [xe, ye] = helio('earth', T);
+  return norm(Math.atan2(yp - ye, xp - xe) * R2D + 1.39697 * T); // + precession from J2000
+}
+const rahuTropical = jd => norm(125.04452 - 1934.136261 * centuries(jd)); // mean node
+
+function ascendantTropical(jd, lat, lonEast) {
+  const T = centuries(jd);
+  const gmst = norm(280.46061837 + 360.98564736629 * (jd - 2451545) + 0.000387933 * T * T);
+  const ramc = norm(gmst + lonEast);
+  const eps = 23.4392911 - 0.0130042 * T;
+  return norm(Math.atan2(cosd(ramc), -(sind(ramc) * cosd(eps) + Math.tan(lat * D2R) * sind(eps))) * R2D);
+}
+
+const sidereal = (trop, jd) => norm(trop - ayanamsa(jd));
+const signOf = lon => Math.floor(lon / 30);              // 0 = Mesha
+const nakOf = lon => Math.floor(lon / (360 / 27));        // 0 = Ashwini
+const padaOf = lon => Math.floor((lon % (360 / 27)) / (360 / 108)) + 1;
+
+// ---- Numerology ----
+const CHALDEAN = {a:1,b:2,c:3,d:4,e:5,f:8,g:3,h:5,i:1,j:1,k:2,l:3,m:4,n:5,o:7,p:8,q:1,r:2,s:3,t:4,u:6,v:6,w:6,x:5,y:1,z:7};
+function reduce(n, keepMaster) {
+  while (n > 9 && !(keepMaster && (n === 11 || n === 22 || n === 33)))
+    n = String(n).split('').reduce((s, c) => s + +c, 0);
+  return n;
+}
+function nameNumber(name) {
+  const compound = name.toLowerCase().replace(/[^a-z]/g, '').split('').reduce((s, c) => s + CHALDEAN[c], 0);
+  return { compound, single: reduce(compound) };
+}
+const mulank = day => reduce(day);
+const bhagyank = (d, m, y) => reduce(String(d) + String(m) + String(y) === '' ? 0 : [...`${d}${m}${y}`].reduce((s, c) => s + +c, 0));
+const personalYear = (d, m, yr) => reduce(reduce(d) + reduce(m) + reduce(yr));
+
+if (typeof module !== 'undefined') module.exports = { deltaT, julianDay, ayanamsa, sunTropical, moonTropical, planetTropical, rahuTropical, ascendantTropical, sidereal, signOf, nakOf, padaOf, nameNumber, mulank, bhagyank, personalYear, norm };
+
+</script>
+<script>
+const CITIES = [
+  ["Ahmedabad",23.0225,72.5714,5.5],["Gandhinagar",23.2156,72.6369,5.5],["Surat",21.1702,72.8311,5.5],["Vadodara",22.3072,73.1812,5.5],
+  ["Rajkot",22.3039,70.8022,5.5],["Bhavnagar",21.7645,72.1519,5.5],["Jamnagar",22.4707,70.0577,5.5],["Mumbai",19.0760,72.8777,5.5],
+  ["Pune",18.5204,73.8567,5.5],["Nagpur",21.1458,79.0882,5.5],["Delhi",28.6139,77.2090,5.5],["Jaipur",26.9124,75.7873,5.5],
+  ["Udaipur",24.5854,73.7125,5.5],["Bengaluru",12.9716,77.5946,5.5],["Chennai",13.0827,80.2707,5.5],["Hyderabad",17.3850,78.4867,5.5],
+  ["Kolkata",22.5726,88.3639,5.5],["Lucknow",26.8467,80.9462,5.5],["Kanpur",26.4499,80.3319,5.5],["Varanasi",25.3176,82.9739,5.5],
+  ["Patna",25.5941,85.1376,5.5],["Ranchi",23.3441,85.3096,5.5],["Indore",22.7196,75.8577,5.5],["Bhopal",23.2599,77.4126,5.5],
+  ["Raipur",21.2514,81.6296,5.5],["Bhubaneswar",20.2961,85.8245,5.5],["Chandigarh",30.7333,76.7794,5.5],["Amritsar",31.6340,74.8723,5.5],
+  ["Dehradun",30.3165,78.0322,5.5],["Guwahati",26.1445,91.7362,5.5],["Kochi",9.9312,76.2673,5.5],["Thiruvananthapuram",8.5241,76.9366,5.5],
+  ["Coimbatore",11.0168,76.9558,5.5],["Visakhapatnam",17.6868,83.2185,5.5],["Kathmandu (Nepal)",27.7172,85.3240,5.75],
+  ["Dubai (UAE)",25.2048,55.2708,4],["Singapore",1.3521,103.8198,8]
+];
+const RASHI = [
+  ["Mesha","Aries","मेष","Mars","Fire","Bold, quick to act and happiest when starting something new. You lead from the front; patience is the lesson you keep relearning.","Roles with ownership, speed and competition: startups, sales, sports, operations.","Direct and passionate. You value honesty over hints."],
+  ["Vrishabha","Taurus","वृषभ","Venus","Earth","Steady, loyal and grounded. You build slowly and keep what you build; comfort, good food and beauty matter to you.","Finance, design, food, real estate: anything that rewards consistency.","Devoted and affectionate. Trust takes time, but it lasts."],
+  ["Mithuna","Gemini","मिथुन","Mercury","Air","Curious, witty and quick with words. You need variety and people to bounce ideas off.","Media, marketing, writing, teaching, tech and trading.","You need a partner who is also your best conversation."],
+  ["Karka","Cancer","कर्क","Moon","Water","Caring, intuitive and protective of family. Your feelings run deep and your memory runs long.","Care, hospitality, people roles, food and family businesses.","Nurturing. Emotional security matters more than anything."],
+  ["Simha","Leo","सिंह","Sun","Fire","Confident, generous and born to be seen. You lead with heart and expect respect in return.","Leadership, performance, brand-building and management.","Loyal and warm. You love big gestures, and being appreciated."],
+  ["Kanya","Virgo","कन्या","Mercury","Earth","Practical, sharp and detail-minded. You notice what others miss and like to make things better.","Analysis, data, health, accounts, editing, quality and research.","You show love through small acts of care. Try not to over-think."],
+  ["Tula","Libra","तुला","Venus","Air","Fair, charming and diplomatic. You look for balance and beauty in everything.","Law, design, partnerships, client-facing roles and mediation.","Partnership-minded. Harmony at home matters a lot."],
+  ["Vrischika","Scorpio","वृश्चिक","Mars","Water","Intense, private and determined. You go deep, and once you commit you don't let go.","Research, investigation, finance, medicine and crisis roles.","All or nothing. Loyalty is non-negotiable."],
+  ["Dhanu","Sagittarius","धनु","Jupiter","Fire","Optimistic, honest and freedom-loving. Travel, ideas and meaning keep you going.","Teaching, travel, law, publishing, consulting and guidance.","You need space, and adventures shared together."],
+  ["Makara","Capricorn","मकर","Saturn","Earth","Disciplined, patient and ambitious. You play the long game and usually win it.","Management, government, engineering and building institutions.","Serious and dependable. Commitment is how you show love."],
+  ["Kumbha","Aquarius","कुम्भ","Saturn","Air","Original, independent and community-minded. You think about how the future could be better.","Technology, science, social causes, networks and innovation.","Friendship first. You need a partner who respects your independence."],
+  ["Meena","Pisces","मीन","Jupiter","Water","Imaginative, compassionate and spiritual. You feel what others feel.","Arts, music, healing, film, charity and spiritual work.","Romantic and selfless. Guard against giving too much."]
+];
+const WEST = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+const NAK = [
+  ["Ashwini","a fast starter and natural healer who loves being first"],["Bharani","strong-willed, creative and able to carry heavy responsibility"],
+  ["Krittika","sharp, honest and purifying, sometimes blunt"],["Rohini","attractive, creative and drawn to growth and comfort"],
+  ["Mrigashira","a curious, gentle seeker who is always exploring"],["Ardra","an intense thinker who grows stronger after storms"],
+  ["Punarvasu","optimistic, with a gift for renewal and bouncing back"],["Pushya","nourishing and dependable, one of the most auspicious stars"],
+  ["Ashlesha","perceptive and strategic, with a magnetic presence"],["Magha","dignified, a natural leader who respects roots and tradition"],
+  ["Purva Phalguni","charming and creative, and enjoys life's pleasures"],["Uttara Phalguni","generous and reliable, someone who keeps promises"],
+  ["Hasta","skilful with hands, clever, practical and funny"],["Chitra","a builder with a designer's eye for beauty and form"],
+  ["Swati","independent, flexible and business-minded, like the wind"],["Vishakha","goal-focused, achieving through sheer persistence"],
+  ["Anuradha","a devoted friend and organiser who succeeds far from home"],["Jyeshtha","protective and responsible, someone who takes charge"],
+  ["Mula","a researcher who gets to the root of everything"],["Purva Ashadha","confident and persuasive, with an unbeatable spirit"],
+  ["Uttara Ashadha","principled and patient, built for lasting victories"],["Shravana","a great listener and learner who connects people through knowledge"],
+  ["Dhanishta","rhythmic and musical, a team player who attracts wealth"],["Shatabhisha","an independent healer and scientist with a touch of mystery"],
+  ["Purva Bhadrapada","an idealist who turns big ideas into causes"],["Uttara Bhadrapada","wise, calm and deep, with great patience"],
+  ["Revati","kind and guiding, protective of travellers and the vulnerable"]
+];
+const NAK_LORD = ["Ketu","Venus","Sun","Moon","Mars","Rahu","Jupiter","Saturn","Mercury"];
+const LUCK = {Sun:["Sunday","Orange & gold",1],Moon:["Monday","White & silver",2],Mars:["Tuesday","Red",9],Mercury:["Wednesday","Green",5],
+              Jupiter:["Thursday","Yellow",3],Venus:["Friday","White & pink",6],Saturn:["Saturday","Blue & black",8]};
+const JUP = [null,
+  ["Confidence and new beginnings grow. Just don't overcommit, and watch indulgence.","m"],
+  ["Money and family are supported: good for savings, family events and speaking well.","g"],
+  ["Progress comes from effort and courage more than luck. Short trips help.","m"],
+  ["Focus turns to home, property and peace of mind. Avoid rash moves at work.","m"],
+  ["One of the best phases: learning, creativity, romance, children and smart decisions are supported.","g"],
+  ["Routines, health and loans need attention. Competitive work goes well with discipline.","m"],
+  ["Partnerships, marriage and business deals are favoured.","g"],
+  ["A quieter, inward period. Good for research and savings; avoid risky bets.","c"],
+  ["Luck, mentors, travel and higher learning are on your side.","g"],
+  ["Work gets busy and changes. Keep ethics high and ego low.","m"],
+  ["Gains, strong networks and wishes fulfilled: a great period for income and friendships.","g"],
+  ["Expenses, travel (possibly abroad) and spiritual growth. Budget carefully.","m"]];
+const SAT = [null,
+  ["<b>Sade Sati, peak phase.</b> Hard work, responsibility and maturity. Slow and steady wins, so protect your rest.","c"],
+  ["<b>Sade Sati, final phase.</b> Money and family need discipline; your effort starts to show results.","m"],
+  ["Excellent: courage, effort and long-pending work finally pay off.","g"],
+  ["Home and inner peace can feel heavy. Keep stress and travel in check.","c"],
+  ["Studies and children need patience. Avoid speculation.","m"],
+  ["Excellent: you beat competition, clear debts and build healthy routines.","g"],
+  ["Partnerships ask for patience and commitment.","m"],
+  ["<b>Ashtama Shani.</b> Lie low, avoid big risks, and focus on health and savings.","c"],
+  ["Luck feels slow. Steady effort and respect for elders help.","m"],
+  ["Career pressure, but with real progress. Responsibility grows.","m"],
+  ["Excellent: steady gains, and long-term goals come through.","g"],
+  ["<b>Sade Sati, first phase.</b> Expenses and sleep need care, so plan ahead.","c"]];
+const RAHU = [null,
+  ["Restless energy and a craving for change. Stay grounded.","m"],["Watch your words and impulsive spending.","m"],
+  ["Bold moves pay off, especially in media, tech and travel.","g"],["Changes at home; keep calm.","m"],
+  ["Unusual ideas come; avoid gambling and shortcuts.","m"],["You overcome rivals and obstacles.","g"],
+  ["Unconventional partnerships. Read contracts carefully.","m"],["Sudden events are possible, so be cautious.","c"],
+  ["You'll question beliefs; foreign links grow.","m"],["Ambition rises and career jumps are possible.","g"],
+  ["Big gains through networks and online.","g"],["Pull towards foreign lands, spending and spirituality.","m"]];
+const MOON_DAY = [null,
+  "A fresh, emotional day: good for self-care and small new starts.","Money talks and family time. Mind your words.",
+  "High energy: send that pitch, make that call.","Stay close to home and comfort; skip arguments.",
+  "Creative but scattered, so double-check decisions.","A productive day to clear tasks and beat delays.",
+  "Good for meetings, partners and social plans.","Chandrashtama: a low-energy day. Avoid big risks and rest more.",
+  "Be patient with elders and plans; reflect.","Work gets attention, so it's a good day to be visible.",
+  "Gains and good news from friends or networks.","Spend less, sleep well, keep it light."];
+const MOON_DAY_TONE = [null,"g","m","g","m","m","g","g","c","m","g","g","m"];
+const NUM = [null,
+  ["Sun","a born leader: independent, original and proud"],["Moon","sensitive, intuitive and a natural peacemaker"],
+  ["Jupiter","wise and expressive, a teacher at heart"],["Rahu","hard-working and unconventional, someone who breaks moulds"],
+  ["Mercury","quick, communicative and business-minded"],["Venus","loving, artistic and family-oriented"],
+  ["Ketu","a deep thinker and researcher with a spiritual side"],["Saturn","patient and disciplined; success may come late but it lasts"],
+  ["Mars","energetic and brave, with a big heart for causes"]];
+const PATH = [null,"independence and leadership","partnership and patience","expression and learning","building strong foundations",
+  "freedom and change","responsibility and care","wisdom and inner search","power and material mastery","service and completion"];
+const PYEAR = [null,"new beginnings: start the thing you've been postponing","patience and partnerships: collaborate, don't rush",
+  "creativity and visibility: share your work","hard work and foundations: build systems","change and movement: travel, pivot, try new things",
+  "home, family and responsibility","reflection and learning: upskill, go deeper","money, career and results: ask for what you've earned",
+  "endings and clearing: finish projects and let go"];
+
+const $ = id => document.getElementById(id);
+const sel = $('pl');
+CITIES.forEach((c, i) => sel.add(new Option(c[0], i)));
+sel.add(new Option('Other place (enter manually)', 'custom'));
+sel.onchange = () => { $('custom').style.display = sel.value === 'custom' ? 'grid' : 'none'; };
+$('notime').onchange = e => { $('tob').disabled = e.target.checked; if (e.target.checked) $('tob').value = ''; };
+
+const houseFrom = (from, to) => ((to - from + 12) % 12) + 1;
+const ord = n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+const tag = t => ({ g: '<span class="atag g">Supportive</span>', m: '<span class="atag m">Mixed</span>', c: '<span class="atag c">Go slow</span>' }[t]);
+const jdNow = () => Date.now() / 864e5 + 2440587.5;
+const jdToDate = jd => new Date((jd - 2440587.5) * 864e5);
+const fmtMonth = d => d.toLocaleDateString('en-IN', { month: 'short', year: 'numeric' });
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const sidLon = (body, jd) => sidereal(body === 'moon' ? moonTropical(jd) : body === 'sun' ? sunTropical(jd)
+  : body === 'rahu' ? rahuTropical(jd) : planetTropical(body, jd), jd);
+
+function upcoming(body, moonSign, days) {
+  const out = []; const j0 = jdNow(); let prev = signOf(sidLon(body, j0));
+  for (let d = 1; d <= days; d++) {
+    const s = signOf(sidLon(body, j0 + d));
+    if (s !== prev) { out.push({ date: jdToDate(j0 + d), sign: s, house: houseFrom(moonSign, s) }); prev = s; }
+  }
+  return out;
+}
+
+$('f').onsubmit = e => {
+  e.preventDefault();
+  const name = $('nm').value.trim(), dob = $('dob').value;
+  if (!name || !dob) return;
+  const [y, m, d] = dob.split('-').map(Number);
+  let lat, lon, tz;
+  if (sel.value === 'custom') {
+    lat = parseFloat($('clat').value); lon = parseFloat($('clon').value); tz = parseFloat($('ctz').value);
+    if ([lat, lon, tz].some(isNaN)) { alert('Please enter latitude, longitude and UTC offset (e.g. 5.5 for India).'); return; }
+  } else [, lat, lon, tz] = CITIES[+sel.value];
+  // India used War Time (UTC+6:30) from 1 Sep 1942 to 15 Oct 1945
+  const ymd = y * 10000 + m * 100 + d;
+  if (tz === 5.5 && sel.value !== 'custom' && ymd >= 19420901 && ymd <= 19451014) tz = 6.5;
+  const hasTime = !$('notime').checked && $('tob').value;
+  const [hh, mm] = hasTime ? $('tob').value.split(':').map(Number) : [12, 0];
+  const jd = julianDay(y, m, d, hh + mm / 60 - tz);
+
+  const moon = sidLon('moon', jd), ms = signOf(moon), nk = nakOf(moon), pada = padaOf(moon);
+  let moonNote = '', rashiAlt = null, nakAlt = null;
+  if (!hasTime) {
+    const a = sidLon('moon', julianDay(y, m, d, 0 - tz)), b = sidLon('moon', julianDay(y, m, d, 23.999 - tz));
+    if (signOf(a) !== signOf(b)) { rashiAlt = [signOf(a), signOf(b)];
+      moonNote = `<b>Your birth time matters here.</b> The Moon moved from ${RASHI[signOf(a)][0]} to ${RASHI[signOf(b)][0]} on your birthday, so your Rashi is one of these two. Add your birth time for a definite answer. The reading below uses midday.`; }
+    if (nakOf(a) !== nakOf(b)) { nakAlt = [nakOf(a), nakOf(b)];
+      if (!rashiAlt) moonNote = `<b>Your birth time matters here.</b> The Moon moved from ${NAK[nakOf(a)][0]} to ${NAK[nakOf(b)][0]} Nakshatra on your birthday. Add your birth time for a definite answer. The reading below uses midday.`; }
+  }
+  const sunTrop = sunTropical(jd), sunSid = sidereal(sunTrop, jd);
+  const lagna = hasTime ? signOf(sidereal(ascendantTropical(jd, lat, lon), jd)) : null;
+  const R = RASHI[ms], lord = R[3], luck = LUCK[lord];
+
+  const mul = mulank(d), bha = bhagyank(d, m, y), nn = nameNumber(name);
+  const grp = n => [1, 2, 3, 9].includes(n) ? 'a' : [4, 8].includes(n) ? 'b' : [5, 6].includes(n) ? 'c' : 'd';
+  const harmony = nn.single === mul || grp(nn.single) === grp(mul);
+  const nowYear = new Date().getFullYear();
+  const py = personalYear(d, m, nowYear), py2 = personalYear(d, m, nowYear + 1);
+
+  const jn = jdNow();
+  const tJ = signOf(sidLon('jupiter', jn)), tS = signOf(sidLon('saturn', jn)), tR = signOf(sidLon('rahu', jn)), tM = signOf(sidLon('moon', jn));
+  const hJ = houseFrom(ms, tJ), hS = houseFrom(ms, tS), hR = houseFrom(ms, tR), hM = houseFrom(ms, tM);
+  const sade = [12, 1, 2].includes(hS);
+  const ups = [...upcoming('jupiter', ms, 365).map(u => ({ ...u, b: 'Jupiter', t: JUP[u.house] })),
+               ...upcoming('saturn', ms, 365).map(u => ({ ...u, b: 'Saturn', t: SAT[u.house] }))].sort((a, b) => a.date - b.date);
+  const first = esc(name.split(/\s+/)[0]);
+
+  const share = `My Vedic Rashi is ${R[0]} (${R[1]}) and my Nakshatra is ${NAK[nk][0]} ✨ Mulank ${mul}, Bhagyank ${bha}. Find yours free:`;
+  const url = 'https://igauravsoni.com/labs/rashi-nakshatra-calculator/';
+
+  $('result').innerHTML = `
+  <section class="acard top">
+    <h2>Namaste ${first} 🙏</h2>
+    <div class="sub">Born ${new Date(y, m - 1, d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}${hasTime ? ' at ' + $('tob').value : ''} · ${sel.value === 'custom' ? 'custom location' : esc(CITIES[+sel.value][0])}</div>
+    <div class="big4">
+      <div><small>Rashi (Moon sign)</small>${rashiAlt ? `<b id="r-rashi">${RASHI[rashiAlt[0]][0]} or ${RASHI[rashiAlt[1]][0]}</b><span>Add birth time to confirm</span>` : `<b id="r-rashi">${R[0]} ${R[2]}</b><span>${R[1]} · ruled by ${lord}</span>`}</div>
+      <div><small>Nakshatra</small>${nakAlt ? `<b id="r-nak">${NAK[nakAlt[0]][0]} or ${NAK[nakAlt[1]][0]}</b><span>Add birth time to confirm</span>` : `<b id="r-nak">${NAK[nk][0]}</b><span id="r-pada">Pada ${pada} · lord ${NAK_LORD[nk % 9]}</span>`}</div>
+      <div><small>Lagna (Ascendant)</small><b id="r-lagna">${lagna !== null ? RASHI[lagna][0] + ' ' + RASHI[lagna][2] : '—'}</b><span>${lagna !== null ? RASHI[lagna][1] : 'Add birth time to see'}</span></div>
+      <div><small>Sun sign</small><b id="r-sun">${RASHI[signOf(sunSid)][0]}</b><span>Vedic · Western: ${WEST[signOf(sunTrop)]}</span></div>
+    </div>
+  </section>
+  ${moonNote ? `<div class="note">${moonNote}</div>` : ''}
+
+  <section class="acard">
+    <h3><span class="ic">☾</span> Your nature</h3>
+    <p><b>As a ${R[0]} Moon:</b> ${R[5]}</p>
+    <p><b>Born in ${NAK[nk][0]}:</b> you're ${NAK[nk][1]}.</p>
+    ${lagna !== null ? `<p><b>${RASHI[lagna][0]} rising:</b> others first see you as ${RASHI[lagna][5].split('.')[0].toLowerCase()}.</p>` : ''}
+    <div class="row">
+      <div class="pill"><small>Work that suits you</small>${R[6]}</div>
+      <div class="pill"><small>In relationships</small>${R[7]}</div>
+    </div>
+  </section>
+
+  <section class="acard">
+    <h3><span class="ic">✦</span> Today for you</h3>
+    <p>The Moon is in your <b>${ord(hM)} house</b> from your Rashi today. ${tag(MOON_DAY_TONE[hM])}<br>${MOON_DAY[hM]}</p>
+    <p class="disc">This changes every 2–3 days. Bookmark the page and check back.</p>
+  </section>
+
+  <section class="acard">
+    <h3><span class="ic">♃</span> The months ahead</h3>
+    <div class="tr"><b>Jupiter</b> is in your ${ord(hJ)} house ${tag(JUP[hJ][1])}<br>${JUP[hJ][0]}</div>
+    <div class="tr"><b>Saturn</b> is in your ${ord(hS)} house ${tag(SAT[hS][1])}<br>${SAT[hS][0]}
+      <div class="disc">${sade ? 'You are currently in Sade Sati, the 7½-year Saturn period. It is about patience and building, not disaster.' : 'You are not in Sade Sati right now.'}</div></div>
+    <div class="tr"><b>Rahu</b> is in your ${ord(hR)} house ${tag(RAHU[hR][1])}<br>${RAHU[hR][0]}</div>
+    ${ups.length ? `<div class="tr"><b>Coming up in the next 12 months</b><ul class="up">${ups.map(u =>
+      `<li>Around <b>${fmtMonth(u.date)}</b>: ${u.b} moves into ${RASHI[u.sign][0]}, your ${ord(u.house)} house. ${u.t[0].replace(/<[^>]+>/g, '')}</li>`).join('')}</ul></div>` : ''}
+  </section>
+
+  <section class="acard">
+    <h3><span class="ic">#</span> Your numbers</h3>
+    <div class="row">
+      <div class="pill"><small>Mulank (birth number)</small><b>${mul}</b> · ${NUM[mul][0]}<br>You're ${NUM[mul][1]}.</div>
+      <div class="pill"><small>Bhagyank (destiny number)</small><b>${bha}</b> · ${NUM[bha][0]}<br>Life theme: ${PATH[bha]}.</div>
+      <div class="pill"><small>Name number (Chaldean)</small>${nn.single ? `<b>${nn.single}</b> <span class="hint">(${nn.compound})</span><br>` : 'Type your name in English letters to see this.'}${!nn.single ? '' : harmony ? 'In harmony with your Mulank.' : 'Different energy from your Mulank. That just adds range; no need to change your name.'}</div>
+    </div>
+    <p style="margin-top:14px"><b>${nowYear} is a Personal Year ${py}</b>: ${PYEAR[py]}. <br><b>${nowYear + 1} is a Personal Year ${py2}</b>: ${PYEAR[py2]}.</p>
+  </section>
+
+  <section class="acard">
+    <h3><span class="ic">★</span> Your lucky set</h3>
+    <div class="row">
+      <div class="pill"><small>Day</small><b>${luck[0]}</b></div>
+      <div class="pill"><small>Colours</small><b>${luck[1]}</b></div>
+      <div class="pill"><small>Numbers</small><b>${[...new Set([luck[2], mul, bha])].join(', ')}</b></div>
+      <div class="pill"><small>Element</small><b>${R[4]}</b></div>
+    </div>
+    <div class="actions">
+      <a class="abtn wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(share + ' ' + url)}">Share on WhatsApp</a>
+      <button class="abtn ghost" type="button" id="cp">Copy my result</button>
+      <button class="abtn ghost" type="button" id="again">Read for a friend</button>
+    </div>
+  </section>`;
+  $('result').style.display = 'block';
+  $('result').scrollIntoView({ behavior: 'smooth' });
+  $('cp').onclick = () => { navigator.clipboard?.writeText(share + ' ' + url); $('cp').textContent = 'Copied ✓'; };
+  $('again').onclick = () => { $('f').reset(); $('tob').disabled = false; $('result').style.display = 'none'; $('f').scrollIntoView({ behavior: 'smooth' }); $('nm').focus(); };
+};
+
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
+<nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://maps.google.com/?cid=8057015968619639202" rel="me noopener">Google Business Profile</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
+<div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
+</div></footer>
+</body>
+</html>

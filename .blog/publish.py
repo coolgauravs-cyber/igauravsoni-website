@@ -27,7 +27,7 @@ def title_of(path):
     f = path.strip("/") + "/index.html"
     s = open(f).read()
     m = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
-    return re.sub("<[^>]+>", "", m.group(1)).strip() if m else path
+    return html.unescape(re.sub("<[^>]+>", "", m.group(1)).strip()) if m else path
 
 
 def main(spec_path):
