@@ -13,6 +13,7 @@
 - [Be the source, not the summary](https://igauravsoni.com/perspectives/be-the-source-not-the-summary/): AI tools are very good at summarising what everyone already says. The content that still earns citations is the content that adds something new.
 
 ## Articles
+- [I Built a Vedic Astrology Calculator With AI in One Evening. Checking It Taught Me More Than Building It.](https://igauravsoni.com/perspectives/built-astrology-tool-with-ai-lessons/): An SEO strategist builds a free Rashi and Nakshatra calculator with AI, finds the bug that looked right, and shares what it means for tool-based content.
 - [Google AI Mode Explained: How It Picks Sources and How to Get Your Site Cited](https://igauravsoni.com/perspectives/google-ai-mode-how-to-get-cited/): What Google AI Mode is, how it chooses which websites to link, what Google's own docs say about getting cited, and how to measure AI Mode traffic in Search Console.
 - [Website Traffic Is Declining Even When Rankings Haven't Changed. Here's What's Really Happening.](https://igauravsoni.com/perspectives/website-traffic-declining-rankings-unchanged/): Rankings stable, impressions up, clicks down: why the Great Decoupling is happening, which sites are still growing, and the new SEO playbook for AI search.
 - [AI-Generated Content: Good or Bad?](https://igauravsoni.com/perspectives/ai-generated-content-good-or-bad/): A deep look at AI-generated content: the real benefits, the trust crisis, case studies of what goes wrong, what search engines reward, and why Human + AI wins.
