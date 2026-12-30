@@ -260,3 +260,5 @@ a,.more{color:#b8470a}
 .tq-li{color:#0a66c2;font-weight:500;text-decoration:none;white-space:nowrap}.tq-li:hover,.tq-li:focus-visible{text-decoration:underline}
 .tq-list{display:grid;gap:16px;margin:18px 0 8px}
 .tq-band .small-note{margin-top:14px}
+
+.brand-logo{display:block;height:33px;width:auto}
