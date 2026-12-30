@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BP6X8P7PWD"></script>
+<script src="/assets/js/ga.js"></script>
 <title>Contact Gaurav Soni — Questions &amp; Speaking</title>
 <meta name="description" content="Get in touch with Gaurav Soni, SEO, AEO and GEO strategist in Ahmedabad, India: ask a question about AI search, invite him to speak, or message on LinkedIn.">
 <link rel="canonical" href="https://igauravsoni.com/contact/">
@@ -63,7 +65,7 @@
 <script>
 document.getElementById('cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,s=document.getElementById('cf-status'),btn=f.querySelector('button');btn.disabled=true;s.textContent='Sending…';
 try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});const j=await r.json();
-if(j.success){f.reset();s.textContent='Thanks — your message has been sent. I will reply by email.';s.className='small-note ok'}else throw new Error(j.message)}catch(err){s.textContent='Sorry, that did not send. Please try again or message me on LinkedIn.';s.className='small-note bad'}btn.disabled=false});
+if(j.success){try{gaLead(f.topic&&f.topic.value)}catch(_){}f.reset();s.textContent='Thanks — your message has been sent. I will reply by email.';s.className='small-note ok'}else throw new Error(j.message)}catch(err){s.textContent='Sorry, that did not send. Please try again or message me on LinkedIn.';s.className='small-note bad'}btn.disabled=false});
 </script>
 <script>try{if(new URLSearchParams(location.search).get("topic")==="speaking"){document.querySelector('#cf select[name="topic"]').value="Speaking, workshop or podcast"}}catch(e){}</script>
 <aside class="prose"><h2>Other ways to connect</h2><ul class="contact-list">
