@@ -53,15 +53,15 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 </script>
 <section class="wrap tool">
 <div class="tool-grid">
-<form class="tool-panel" id="rb" onsubmit="return false">
+<form class="tool-panel" id="rb" onsubmit="return false" toolname="generate_ai_robots_txt" tooldescription="Generate a robots.txt that allows or blocks search engines, AI answer bots and AI training crawlers, with an optional sitemap and disallowed paths." toolautosubmit>
 <fieldset><legend>Search engines</legend><div class="bots" data-group="search"></div></fieldset>
 <fieldset><legend>AI search &amp; answers <small>(fetch pages to answer users)</small></legend><div class="bots" data-group="answer"></div></fieldset>
 <fieldset><legend>AI training <small>(collect data to train models)</small></legend><div class="bots" data-group="train"></div></fieldset>
-<label>Sitemap URL<input id="rb-sm" type="url" placeholder="https://example.com/sitemap.xml"></label>
-<label>Disallow for everyone (one path per line)<textarea id="rb-dis" rows="3" placeholder="/admin/&#10;/cart/"></textarea></label>
+<label>Sitemap URL<input id="rb-sm" name="sm" toolparamdescription="Sitemap URL, e.g. https://example.com/sitemap.xml" type="url" placeholder="https://example.com/sitemap.xml"></label>
+<label>Disallow for everyone (one path per line)<textarea id="rb-dis" name="dis" toolparamdescription="Paths to disallow for every crawler, one per line" rows="3" placeholder="/admin/&#10;/cart/"></textarea></label>
 </form>
 <div class="tool-out"><div class="out-head"><strong>robots.txt</strong><span><button type="button" class="btn sm" onclick="copyOut('rb-out',this)">Copy</button> <button type="button" class="btn sm ghost" onclick="dl('rb-out','robots.txt')">Download</button></span></div>
-<textarea id="rb-out" rows="22" readonly></textarea></div>
+<textarea id="rb-out" aria-label="Generated output" rows="22" readonly></textarea></div>
 </div>
 <script>
 const BOTS={search:[['Googlebot','Google Search'],['Bingbot','Bing & Copilot'],['Applebot','Apple Siri & Spotlight'],['DuckDuckBot','DuckDuckGo']],
@@ -73,8 +73,19 @@ function gen(){let out='# robots.txt generated with igauravsoni.com/tools/\n\n';
 document.querySelectorAll('[data-bot]').forEach(i=>{out+='User-agent: '+i.dataset.bot+'\n'+(i.checked?(dis.length?dis.map(d=>'Disallow: '+d).join('\n')+'\n':'')+'Allow: /':'Disallow: /')+'\n\n'});
 out+='User-agent: *\n'+(dis.length?dis.map(d=>'Disallow: '+d).join('\n')+'\n':'')+'Allow: /\n';const sm=document.getElementById('rb-sm').value.trim();if(sm)out+='\nSitemap: '+sm+'\n';document.getElementById('rb-out').value=out}
 document.getElementById('rb').addEventListener('input',gen);gen();
-</script></section>
+</script>
+<script>/* WebMCP: return the tool result to an AI agent (no effect in other browsers) */document.getElementById('rb').addEventListener('submit',function(e){e.preventDefault();gen();if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(document.getElementById('rb-out').value));});</script>
+</section>
 <div class="wrap narrow prose">
+<h2>Search bots, AI crawlers and user agents: the difference</h2>
+<p>Not every "AI bot" does the same job, so it is worth deciding bot by bot:</p>
+<ul><li><strong>Search and retrieval bots</strong> (for example OAI-SearchBot, Claude-SearchBot, PerplexityBot) fetch pages so AI search tools can cite them in answers. Blocking them makes it harder to be cited.</li><li><strong>User-triggered agents</strong> (ChatGPT-User, Claude-User, Perplexity-User) fetch a page because a person asked the assistant to open it.</li><li><strong>Training crawlers</strong> (GPTBot, ClaudeBot, CCBot) collect content for model training. Some publishers block these while allowing search bots.</li><li><strong>Google-Extended</strong> is a control token for Gemini model training and grounding; it does not change how Googlebot crawls or ranks your pages.</li></ul>
+<h2>Which setting fits you?</h2>
+<ul><li><strong>Most businesses and personal brands:</strong> allow everything. You want to be found, read and cited.</li><li><strong>Publishers with paid or licensed content:</strong> consider allowing search and user agents but blocking training crawlers.</li><li><strong>Private or staging sites:</strong> don't rely on robots.txt — use authentication. robots.txt is a public request, not a lock.</li></ul>
+<h2>After you upload it</h2>
+<ol><li>Put the file at <code>yoursite.com/robots.txt</code> (it must be at the root).</li><li>Check it in Google Search Console's robots.txt report.</li><li>Check your CDN or firewall too: some hosting and security settings block AI crawlers even when robots.txt allows them.</li></ol>
+<p>Read the full guide: <a href="/perspectives/gptbot-claudebot-perplexitybot-allow-or-block/">GPTBot, ClaudeBot, PerplexityBot: should you allow or block AI crawlers?</a></p>
+
 <h2>How to use it</h2><ol><li>Pick Allow or Block for each bot group, or set bots one by one.</li><li>Add your sitemap URL and any folders you never want crawled.</li><li>Copy or download the result and upload it as /robots.txt at the root of your domain.</li></ol>
 <section class="faq" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Does blocking GPTBot stop my site appearing in ChatGPT search?</summary><p>Not necessarily. OpenAI documents GPTBot for training and OAI-SearchBot for search; blocking GPTBot while allowing OAI-SearchBot is a common choice. Check each company&#x27;s current crawler documentation, as names and roles change.</p></details><details><summary>Does robots.txt guarantee a bot stays out?</summary><p>No. robots.txt is a public request that reputable crawlers follow; it is not access control. Use authentication to protect private content.</p></details></section>
 <h2>More free tools</h2><ul><li><a href="/tools/schema-markup-generator/">Schema Markup Generator</a></li><li><a href="/tools/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/tools/answer-readiness-checker/">Answer-Readiness Checker</a></li><li><a href="/tools/serp-snippet-preview/">SERP Snippet Preview</a></li></ul>
@@ -83,6 +94,7 @@ document.getElementById('rb').addEventListener('input',gen);gen();
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
+<nav aria-label="Guides and tools" class="foot-guides"><strong>Guides:</strong> <a href="/learn/what-is-aeo/">What is AEO?</a><a href="/learn/what-is-geo/">What is GEO?</a><a href="/learn/seo-vs-aeo-vs-geo/">SEO vs AEO vs GEO</a><a href="/learn/glossary/">AI search glossary</a> <strong>Free tools:</strong> <a href="/tools/llms-txt-generator/">llms.txt generator</a><a href="/tools/ai-crawler-robots-txt-generator/">AI robots.txt generator</a><a href="/tools/schema-markup-generator/">Schema generator</a><a href="/tools/answer-readiness-checker/">Answer-readiness checker</a><a href="/tools/serp-snippet-preview/">SERP preview</a></nav>
 <nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://maps.google.com/?cid=8057015968619639202" rel="me noopener">Google Business Profile</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/labs/">Labs</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>

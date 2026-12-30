@@ -53,10 +53,10 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 </script>
 <section class="wrap tool">
 <div class="tool-grid">
-<form class="tool-panel" id="sp" onsubmit="return false">
-<label>Page URL<input id="sp-url" value="https://igauravsoni.com/learn/what-is-aeo/"></label>
-<label>Title tag <small id="sp-tc"></small><input id="sp-t" value="What is AEO (Answer Engine Optimization)? A plain-English guide"></label>
-<label>Meta description <small id="sp-dc"></small><textarea id="sp-d" rows="4">AEO is the practice of shaping content so AI assistants and search features pick it as the direct answer. Here is how it works and where to start.</textarea></label>
+<form class="tool-panel" id="sp" onsubmit="return false" toolname="preview_serp_snippet" tooldescription="Check a page title and meta description against typical Google length limits and show how they may be truncated." toolautosubmit>
+<label>Page URL<input id="sp-url" name="url" toolparamdescription="Full page URL" value="https://igauravsoni.com/learn/what-is-aeo/"></label>
+<label>Title tag <small id="sp-tc"></small><input id="sp-t" name="t" toolparamdescription="Title tag text" value="What is AEO (Answer Engine Optimization)? A plain-English guide"></label>
+<label>Meta description <small id="sp-dc"></small><textarea id="sp-d" name="d" toolparamdescription="Meta description text" rows="4">AEO is the practice of shaping content so AI assistants and search features pick it as the direct answer. Here is how it works and where to start.</textarea></label>
 </form>
 <div class="tool-out"><p class="eyebrow">Desktop preview</p><div class="serp" id="sp-prev"></div><p class="eyebrow" style="margin-top:22px">Mobile preview</p><div class="serp mob" id="sp-prev-m"></div></div>
 </div>
@@ -68,8 +68,18 @@ const tc=document.getElementById('sp-tc'),dc=document.getElementById('sp-dc');tc
 const card=(tn,dn)=>'<div class="s-site"><span class="fav">'+esc(host.charAt(0).toUpperCase())+'</span><span><b>'+esc(host)+'</b><br><small>'+esc(host+(path?' › '+path:''))+'</small></span></div><div class="s-title">'+esc(cut(t,tn))+'</div><div class="s-desc">'+esc(cut(d,dn))+'</div>';
 document.getElementById('sp-prev').innerHTML=card(60,158);document.getElementById('sp-prev-m').innerHTML=card(75,120)}
 document.getElementById('sp').addEventListener('input',run);run();
-</script></section>
+</script>
+<script>/* WebMCP: return the tool result to an AI agent (no effect in other browsers) */document.getElementById('sp').addEventListener('submit',function(e){e.preventDefault();run();if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve('Title: '+document.getElementById('sp-tc').textContent+'\nDescription: '+document.getElementById('sp-dc').textContent+'\nPreview: '+document.getElementById('sp-prev').innerText));});</script>
+</section>
 <div class="wrap narrow prose">
+<h2>Why titles and descriptions still matter in AI search</h2>
+<p>Your title tag is often the first thing both people and machines read. In classic results it decides the click; in AI features, the linked sources are usually shown with their titles, so a clear, specific title helps your page look like the right source to open.</p>
+<h2>Writing a good title and description</h2>
+<ul><li>Lead with the topic or question the page answers, then add your brand at the end if there is room.</li><li>Keep titles roughly under 60 characters so they are less likely to be cut off; the preview shows you where the cut falls.</li><li>Write the meta description as a one- or two-sentence answer plus a reason to click, roughly 140–160 characters.</li><li>Make every page's title unique. Duplicate titles make it harder for search engines to choose the right page.</li></ul>
+<h2>Why Google sometimes rewrites your title</h2>
+<p>Google may show a different title or snippet if it thinks another version describes the page better — for example when a title is very long, stuffed with keywords, or doesn't match the page's main heading. Matching your title closely to your H1 and keeping it honest makes rewrites less likely.</p>
+<p>Related reading: <a href="/learn/seo-vs-aeo-vs-geo/">SEO vs AEO vs GEO</a> · <a href="/perspectives/website-traffic-declining-rankings-unchanged/">Why traffic can fall while rankings hold</a></p>
+
 <h2>How to use it</h2><ol><li>Enter the page URL, title tag and meta description.</li><li>Keep titles roughly under 60 characters and descriptions roughly under 155–160 so they are less likely to be cut.</li><li>Remember Google may rewrite either one; a clear, accurate summary of the page is the best defence.</li></ol>
 <section class="faq" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Why does Google change my title or description?</summary><p>Google can rewrite titles and snippets when it thinks other text on the page better matches the search. Accurate, specific titles and descriptions are rewritten less often.</p></details><details><summary>Is character count exact?</summary><p>No. Google truncates by pixel width, so character limits are a guide. This preview uses approximate widths.</p></details></section>
 <h2>More free tools</h2><ul><li><a href="/tools/ai-crawler-robots-txt-generator/">AI Crawler robots.txt Generator</a></li><li><a href="/tools/schema-markup-generator/">Schema Markup Generator</a></li><li><a href="/tools/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/tools/answer-readiness-checker/">Answer-Readiness Checker</a></li></ul>
@@ -78,6 +88,7 @@ document.getElementById('sp').addEventListener('input',run);run();
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
+<nav aria-label="Guides and tools" class="foot-guides"><strong>Guides:</strong> <a href="/learn/what-is-aeo/">What is AEO?</a><a href="/learn/what-is-geo/">What is GEO?</a><a href="/learn/seo-vs-aeo-vs-geo/">SEO vs AEO vs GEO</a><a href="/learn/glossary/">AI search glossary</a> <strong>Free tools:</strong> <a href="/tools/llms-txt-generator/">llms.txt generator</a><a href="/tools/ai-crawler-robots-txt-generator/">AI robots.txt generator</a><a href="/tools/schema-markup-generator/">Schema generator</a><a href="/tools/answer-readiness-checker/">Answer-readiness checker</a><a href="/tools/serp-snippet-preview/">SERP preview</a></nav>
 <nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://maps.google.com/?cid=8057015968619639202" rel="me noopener">Google Business Profile</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/labs/">Labs</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>

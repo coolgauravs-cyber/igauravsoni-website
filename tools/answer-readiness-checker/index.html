@@ -53,9 +53,9 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 </script>
 <section class="wrap tool">
 <div class="tool-grid">
-<form class="tool-panel" id="ar" onsubmit="return false">
-<label>The question<input id="ar-q" placeholder="What is answer engine optimization?"></label>
-<label>Your answer paragraph<textarea id="ar-a" rows="10" placeholder="Paste the paragraph that appears right under the question heading…"></textarea></label>
+<form class="tool-panel" id="ar" onsubmit="return false" toolname="check_answer_readiness" tooldescription="Score how easy a paragraph is for AI search tools to quote as the answer to a question (0-100) and list what to fix." toolautosubmit>
+<label>The question<input id="ar-q" name="q" toolparamdescription="The question the paragraph should answer" placeholder="What is answer engine optimization?"></label>
+<label>Your answer paragraph<textarea id="ar-a" name="a" toolparamdescription="The answer paragraph to evaluate" rows="10" placeholder="Paste the paragraph that appears right under the question heading…"></textarea></label>
 </form>
 <div class="tool-out"><div class="score"><span id="ar-score">–</span><small>/100 answer readiness</small></div><ul id="ar-list" class="checks"><li>Paste a question and answer to start.</li></ul></div>
 </div>
@@ -77,8 +77,18 @@ const vague=(a.match(/\b(very|really|basically|leverage|cutting-edge|world-class
 const selfc=!/^(this|it|they|these|that)\b/i.test(first);add(selfc,false,5,selfc?'Opening sentence stands on its own.':'Starts with "'+esc(first.split(' ')[0])+'", which depends on earlier text. Name the subject instead.');
 S.textContent=Math.round(sc);S.className=sc>=75?'ok':sc>=50?'warn':'bad';L.innerHTML=checks.join('')}
 document.getElementById('ar').addEventListener('input',run);
-</script></section>
+</script>
+<script>/* WebMCP: return the tool result to an AI agent (no effect in other browsers) */document.getElementById('ar').addEventListener('submit',function(e){e.preventDefault();run();if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(document.getElementById('ar-score').textContent+'/100\n'+[...document.querySelectorAll('#ar-list li')].map(l=>'- '+l.textContent).join('\n')));});</script>
+</section>
 <div class="wrap narrow prose">
+<h2>What the checker looks for</h2>
+<ul><li><strong>Does the first sentence answer the question?</strong> It should restate the subject and give the answer directly, so it still makes sense when quoted alone.</li><li><strong>Length.</strong> Around 40–90 words is long enough to be complete and short enough to be lifted whole.</li><li><strong>Readability.</strong> Shorter sentences and plain words are easier for people and machines to reuse.</li><li><strong>Specifics.</strong> Numbers, names, places and steps make a passage more useful — and more quotable — than adjectives.</li><li><strong>Filler.</strong> Hype words ("best-in-class", "cutting-edge") add nothing an answer engine can use.</li></ul>
+<h2>How to use the score</h2>
+<p>Treat the score as a writing aid, not a ranking prediction. A passage that scores well is easy to extract; whether it gets cited still depends on whether the page is indexed, trusted and relevant to the query. Use it on the paragraph directly under each question-style heading on your most important pages.</p>
+<h2>Example</h2>
+<p><strong>Question:</strong> What is AEO?<br><strong>Weak answer:</strong> "In today's fast-moving digital world, there are many new ideas that businesses should think about."<br><strong>Strong answer:</strong> "AEO (Answer Engine Optimization) is the practice of structuring content so AI assistants and search features can use it as the direct answer to a question. It builds on SEO but focuses on clear, quotable passages."</p>
+<p>Learn the method: <a href="/learn/what-is-aeo/">What is AEO? A plain-English guide</a></p>
+
 <h2>How to use it</h2><ol><li>Type the question your section is meant to answer.</li><li>Paste the paragraph that sits directly under that heading.</li><li>Read the checks and fix the red and amber items. Scores are rules of thumb, not a ranking guarantee.</li></ol>
 <section class="faq" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>What makes a passage easy to quote?</summary><p>It answers the question in its first sentence, stays self-contained, uses specific facts rather than vague claims, and is short enough to lift — roughly 40 to 60 words for the core answer is a common guideline.</p></details><details><summary>Does a high score guarantee AI citations?</summary><p>No. Answer engines also weigh crawlability, authority, freshness and competing sources. This tool only checks how quotable your writing is.</p></details></section>
 <h2>More free tools</h2><ul><li><a href="/tools/ai-crawler-robots-txt-generator/">AI Crawler robots.txt Generator</a></li><li><a href="/tools/schema-markup-generator/">Schema Markup Generator</a></li><li><a href="/tools/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/tools/serp-snippet-preview/">SERP Snippet Preview</a></li></ul>
@@ -87,6 +97,7 @@ document.getElementById('ar').addEventListener('input',run);
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
+<nav aria-label="Guides and tools" class="foot-guides"><strong>Guides:</strong> <a href="/learn/what-is-aeo/">What is AEO?</a><a href="/learn/what-is-geo/">What is GEO?</a><a href="/learn/seo-vs-aeo-vs-geo/">SEO vs AEO vs GEO</a><a href="/learn/glossary/">AI search glossary</a> <strong>Free tools:</strong> <a href="/tools/llms-txt-generator/">llms.txt generator</a><a href="/tools/ai-crawler-robots-txt-generator/">AI robots.txt generator</a><a href="/tools/schema-markup-generator/">Schema generator</a><a href="/tools/answer-readiness-checker/">Answer-readiness checker</a><a href="/tools/serp-snippet-preview/">SERP preview</a></nav>
 <nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://maps.google.com/?cid=8057015968619639202" rel="me noopener">Google Business Profile</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/labs/">Labs</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>

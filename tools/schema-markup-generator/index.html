@@ -53,12 +53,12 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 </script>
 <section class="wrap tool">
 <div class="tool-grid">
-<form class="tool-panel" id="sg" onsubmit="return false">
-<label>Schema type<select id="sg-type"><option>FAQPage</option><option>Person</option><option>Organization</option><option>Article</option></select></label>
+<form class="tool-panel" id="sg" onsubmit="return false" toolname="generate_schema_markup" tooldescription="Generate JSON-LD structured data for FAQPage, Person, Organization or Article from the fields provided." toolautosubmit>
+<label>Schema type<select id="sg-type" name="type" toolparamdescription="Schema type: FAQPage, Person, Organization or Article"><option>FAQPage</option><option>Person</option><option>Organization</option><option>Article</option></select></label>
 <div id="sg-fields"></div>
 </form>
 <div class="tool-out"><div class="out-head"><strong>JSON-LD</strong><span><button type="button" class="btn sm" onclick="copyOut('sg-out',this)">Copy</button></span></div>
-<textarea id="sg-out" rows="24" readonly></textarea></div>
+<textarea id="sg-out" aria-label="Generated JSON-LD schema" rows="24" readonly></textarea></div>
 </div>
 <script>
 const F={Person:[['name','Full name'],['jobTitle','Job title'],['url','Website URL'],['image','Photo URL'],['description','Short bio'],['worksFor','Company name'],['sameAs','Profile URLs (one per line)','ta']],
@@ -75,8 +75,19 @@ else if(t==='Article'){['headline','description','url','image','datePublished','
 else{F[t].forEach(([k])=>{const x=v(k);if(!x)return;if(k==='sameAs')o.sameAs=x.split('\n').map(s=>s.trim()).filter(Boolean);else if(k==='worksFor')o.worksFor={'@type':'Organization',name:x};else o[k]=x})}
 document.getElementById('sg-out').value='<script type="application/ld+json">\n'+JSON.stringify(o,null,2)+'\n</'+'script>'}
 document.getElementById('sg-type').addEventListener('change',fields);document.getElementById('sg').addEventListener('input',gen);fields();
-</script></section>
+</script>
+<script>/* WebMCP: return the tool result to an AI agent (no effect in other browsers) */document.getElementById('sg').addEventListener('submit',function(e){e.preventDefault();gen();if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(document.getElementById('sg-out').value));});</script>
+</section>
 <div class="wrap narrow prose">
+<h2>Which schema type should I use?</h2>
+<ul><li><strong>Person</strong> — for a personal brand, author or professional profile page. Include name, job title, image and sameAs links to your official profiles.</li><li><strong>Organization</strong> — for a company's homepage or About page: legal or trading name, logo, URL and official profiles.</li><li><strong>Article</strong> — for blog posts, guides and news: headline, author, publish and update dates, image.</li><li><strong>FAQPage</strong> — for a page that visibly lists questions with their answers.</li></ul>
+<p>Pick the type that describes what the page actually is. A homepage for a person is a ProfilePage about a Person; a blog post is an Article written by that Person.</p>
+<h2>How to test it</h2>
+<ol><li>Paste the generated code inside the page's <code>&lt;head&gt;</code> or just before <code>&lt;/body&gt;</code>.</li><li>Run the page through <a href="https://search.google.com/test/rich-results" rel="noopener">Google's Rich Results Test</a> to see which rich results it is eligible for.</li><li>Run it through the <a href="https://validator.schema.org/" rel="noopener">Schema.org validator</a> to catch property errors Google's tool ignores.</li><li>After publishing, watch Search Console's Enhancements reports for errors on the live site.</li></ol>
+<h2>Common mistakes</h2>
+<ul><li>Marking up content that isn't visible on the page — against Google's guidelines.</li><li>Using a different name or logo in schema than on the page and your profiles.</li><li>Several conflicting Organization or Person blocks on the same page from different plugins.</li><li>Expecting schema to unlock AI answers by itself. Google says no special markup is required for AI features; schema helps machines understand the page, but content and trust do the heavy lifting.</li></ul>
+<p>Related reading: <a href="/learn/what-is-aeo/">What is AEO?</a> · <a href="/learn/glossary/">AI search glossary</a></p>
+
 <h2>How to use it</h2><ol><li>Choose a schema type and fill in the fields that apply to your page.</li><li>Only describe what is visible on the page — structured data must match the content.</li><li>Paste the output into your page&#x27;s HTML, then test it with Google&#x27;s Rich Results Test or the Schema.org validator.</li></ol>
 <section class="faq" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>Does schema markup help with AI search?</summary><p>Structured data helps machines understand who and what a page is about. Google says there is no special markup needed for AI features, but accurate schema supports clear entity understanding.</p></details><details><summary>Will FAQ schema get me rich results?</summary><p>Google currently shows FAQ rich results only for a limited set of well-known authoritative sites, but FAQPage markup still describes your content clearly to machines.</p></details></section>
 <h2>More free tools</h2><ul><li><a href="/tools/ai-crawler-robots-txt-generator/">AI Crawler robots.txt Generator</a></li><li><a href="/tools/llms-txt-generator/">llms.txt Generator</a></li><li><a href="/tools/answer-readiness-checker/">Answer-Readiness Checker</a></li><li><a href="/tools/serp-snippet-preview/">SERP Snippet Preview</a></li></ul>
@@ -85,6 +96,7 @@ document.getElementById('sg-type').addEventListener('change',fields);document.ge
 </main>
 <footer class="site-footer"><div class="wrap">
 <div><strong>Gaurav Soni</strong><br>SEO, AEO &amp; GEO strategist · Ahmedabad, India</div>
+<nav aria-label="Guides and tools" class="foot-guides"><strong>Guides:</strong> <a href="/learn/what-is-aeo/">What is AEO?</a><a href="/learn/what-is-geo/">What is GEO?</a><a href="/learn/seo-vs-aeo-vs-geo/">SEO vs AEO vs GEO</a><a href="/learn/glossary/">AI search glossary</a> <strong>Free tools:</strong> <a href="/tools/llms-txt-generator/">llms.txt generator</a><a href="/tools/ai-crawler-robots-txt-generator/">AI robots.txt generator</a><a href="/tools/schema-markup-generator/">Schema generator</a><a href="/tools/answer-readiness-checker/">Answer-readiness checker</a><a href="/tools/serp-snippet-preview/">SERP preview</a></nav>
 <nav aria-label="Elsewhere"><a href="https://www.youtube.com/@GauravSoni" rel="me noopener">YouTube</a><a href="https://www.linkedin.com/in/igauravsoni/" rel="me noopener">LinkedIn</a><a href="https://www.slideshare.net/coolgauravs" rel="me noopener">SlideShare</a><a href="https://bsky.app/profile/igauravsoni.bsky.social" rel="me noopener">Bluesky</a><a href="https://maps.google.com/?cid=8057015968619639202" rel="me noopener">Google Business Profile</a><a href="https://topmate.io/igauravsoni" rel="me noopener">Topmate</a><a href="/talks/">Talks</a><a href="/privacy/">Privacy</a><a href="/labs/">Labs</a><a href="/ahmedabad/">Play: Ahmedabad Explore</a><a href="/contact/">Contact</a></nav>
 <div class="small">© 2026 Gaurav Soni. Last updated <time datetime="2026-12-05">2026-12-05</time>.</div>
 </div></footer>

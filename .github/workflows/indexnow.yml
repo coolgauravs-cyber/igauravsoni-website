@@ -1,0 +1,26 @@
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.html', 'sitemap.xml']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Submit changed URLs to IndexNow (Bing, Yandex, Seznam, Naver)
+        run: |
+          KEY=9f3c2a7e5b1d4c8fa06e2b7d1c5f8a34
+          URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v -E '^(f|insights)/|^404\.html$' \
+            | sed -E 's#(^|/)index\.html$#\1#; s#^#https://igauravsoni.com/#' | sort -u | head -9000)
+          if [ -z "$URLS" ]; then echo "No page changes"; exit 0; fi
+          echo "$URLS"
+          # wait for GitHub Pages to finish deploying before pinging
+          sleep 90
+          LIST=$(printf '%s\n' $URLS | jq -R . | jq -s .)
+          jq -n --arg key "$KEY" --argjson urls "$LIST" \
+            '{host:"igauravsoni.com",key:$key,keyLocation:("https://igauravsoni.com/"+$key+".txt"),urlList:$urls}' > body.json
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @body.json
