@@ -1,52 +1,89 @@
 {
   "slug": "case-study-aeo-work-on-my-own-site",
-  "title": "Case Study: 3 Weeks of AEO Work on My Own Website",
-  "h1": "Case Study: What 3 Weeks of AEO and SEO Work Did (and Didn't Do) for My Own Website",
-  "description": "A real case study: the AEO audit scores, Search Console numbers and AI answers for igauravsoni.com over three weeks, what I fixed and what still doesn't rank.",
-  "summary": "In three weeks of fixes my site's AEO audit score went from 69.9 to 81.8, ChatGPT started citing my own pages for my name, and Google indexed 68 pages. But the guides still rank around page two, because technical fixes can't replace links from other websites: Search Console shows only two.",
+  "title": "Case Study: 3 Weeks of AEO Work on a Small Website",
+  "h1": "Case Study: What 3 Weeks of AEO and SEO Work Did (and Didn't Do) for a Small Education Site",
+  "description": "A real, anonymous case study: AEO audit scores, Search Console numbers and AI answers for a small education site over 3 weeks, what worked and what didn't.",
+  "summary": "In three weeks of fixes a small education site's AEO audit score went from 69.9 to 81.8, ChatGPT started citing the site's own pages for the owner's name, and Google indexed 68 pages. But the guides still rank around page two, because technical fixes can't replace links from other websites: Search Console shows only two.",
   "date": "2026-12-30",
-  "tags": ["Case study", "AEO", "GEO", "Search Console", "AI search", "Technical SEO"],
+  "tags": [
+    "Case study",
+    "AEO",
+    "GEO",
+    "Search Console",
+    "AI search",
+    "Technical SEO"
+  ],
   "sections": [
     {
       "h": "Why I'm sharing my own numbers",
-      "html": "<p>Most AEO and GEO advice comes with no numbers attached, or with numbers you can't check. So I'm using the one site where I can show everything: this one. igauravsoni.com is a small, static education site on GitHub Pages. It was rebuilt in early December 2026, so it is new in Google's eyes, which makes it a fair test of what a normal small site can expect.</p><p>Everything below comes from my own audits, my own Search Console account and live prompts I typed into AI tools. Nothing is rounded up or borrowed from someone else's site. Where something didn't work, I say so, because that is the part you can learn the most from.</p>"
+      "html": "<p>Most AEO and GEO advice comes with no numbers attached, or with numbers you can't check. This case study is different: every number comes from a project I can see end to end, a small personal education site about SEO and AI search. I'm keeping it anonymous, so there are no names or URLs here, but nothing is rounded up or borrowed from elsewhere.</p><p>The site is a small static site that was rebuilt in early December 2026, so it is new in Google's eyes. That makes it a fair test of what a normal small site can expect. All numbers come from my audits, the site's Search Console account and live prompts typed into AI tools. Where something didn't work, I say so, because that is the part you can learn the most from.</p>"
     },
     {
       "h": "The starting point (10 December 2026)",
-      "html": "<p>I ran my AEO readiness checklist, which covers brand clarity, content, schema, local signals, trust and AI visibility (a section on whether AI agents can use the site was added on 16 December). The first score was <strong>69.9 out of 100</strong>. The main gaps were:</p><ul><li><strong>Schema date errors.</strong> Some <code>dateModified</code> values were plain dates, and Google's Rich Results Test flagged them as invalid. One small format problem, repeated on dozens of pages.</li><li><strong>A messy brand story off-site.</strong> Different profiles said different things about my experience and what I do. AI tools repeat whatever they find, so inconsistent profiles become inconsistent answers.</li><li><strong>No measurement.</strong> Search Console was only just set up, and there was no analytics at all, so I couldn't see AI referrals.</li><li><strong>Thin pages.</strong> My free tool pages had about 250 words each, and my main guides were 375 to 640 words.</li></ul>"
+      "html": "<p>I ran my AEO readiness checklist, which covers brand clarity, content, schema, local signals, trust and AI visibility (a section on whether AI agents can use the site was added on 16 December). The first score was <strong>69.9 out of 100</strong>. The main gaps were:</p><ul><li><strong>Schema date errors.</strong> Some <code>dateModified</code> values were plain dates, and Google's Rich Results Test flagged them as invalid. One small format problem, repeated on dozens of pages.</li><li><strong>A messy brand story off-site.</strong> Different profiles said different things about the owner's experience and what they do. AI tools repeat whatever they find, so inconsistent profiles become inconsistent answers.</li><li><strong>No measurement.</strong> Search Console was only just set up, and there was no analytics at all, so I couldn't see AI referrals.</li><li><strong>Thin pages.</strong> The free tool pages had about 250 words each, and the main guides were 375 to 640 words.</li></ul>"
     },
     {
       "h": "What I changed, in order",
-      "html": "<p>I didn't redesign anything. The work was a series of small, boring fixes:</p><ol><li><strong>Fixed the schema dates</strong> across the whole site (full ISO date-times with the +05:30 time zone), then re-tested in the Rich Results Test until every page type came back valid.</li><li><strong>Cleaned up profiles</strong> so my Topmate, YouTube and site all describe me the same way: an SEO, AEO and GEO strategist and educator with 15+ years in search.</li><li><strong>Submitted the sitemap</strong> in Search Console and asked Google to re-crawl the most important pages.</li><li><strong>Made the tools usable by AI agents</strong>: proper labels on every input and output, and WebMCP attributes on the tool forms so an agent can call them directly. Google's Lighthouse Agentic Browsing check now passes 3 of 3 on the home page and on the llms.txt generator page.</li><li><strong>Rewrote the thin pages.</strong> Each pillar guide is now about 1,100 words, with a measurement table, a 90-day plan and sources. Each tool page explains when and why to use the tool.</li><li><strong>Fixed internal links.</strong> Search Console's Links report showed that almost every internal link pointed to my home, about and contact pages, and the guides got about 7 each. A footer that links every guide and tool on all 70 pages fixes that.</li><li><strong>Added IndexNow</strong>, so Bing and other engines are told about changed pages every time the site updates, and added the site to Bing Webmaster Tools.</li></ol>"
+      "html": "<p>I didn't redesign anything. The work was a series of small, boring fixes:</p><ol><li><strong>Fixed the schema dates</strong> across the whole site (full ISO date-times with the +05:30 time zone), then re-tested in the Rich Results Test until every page type came back valid.</li><li><strong>Cleaned up profiles</strong> so the owner's booking page, YouTube channel and website all describe them the same way, with the same role and the same years of experience.</li><li><strong>Submitted the sitemap</strong> in Search Console and asked Google to re-crawl the most important pages.</li><li><strong>Made the tools usable by AI agents</strong>: proper labels on every input and output, and WebMCP attributes on the tool forms so an agent can call them directly. Google's Lighthouse Agentic Browsing check now passes 3 of 3 on the home page and on the llms.txt generator page.</li><li><strong>Rewrote the thin pages.</strong> Each pillar guide is now about 1,100 words, with a measurement table, a 90-day plan and sources. Each tool page explains when and why to use the tool.</li><li><strong>Fixed internal links.</strong> Search Console's Links report showed that almost every internal link pointed to the home, about and contact pages, and the guides got about 7 each. A footer that links every guide and tool on all 70 pages fixes that.</li><li><strong>Added IndexNow</strong>, so Bing and other engines are told about changed pages every time the site updates, and added the site to Bing Webmaster Tools.</li></ol>"
     },
     {
       "h": "The results after three weeks",
-      "html": "<table><thead><tr><th>Measure</th><th>Start (10 Dec)</th><th>Now (30 Dec)</th></tr></thead><tbody><tr><td>AEO audit score</td><td>69.9</td><td>81.8 (16 Dec)</td></tr><tr><td>Pages indexed by Google</td><td>Not yet reported</td><td>68</td></tr><tr><td>Search clicks / impressions (Search Console)</td><td>0 / 0</td><td>9 / 294</td></tr><tr><td>Average position</td><td>—</td><td>10.7</td></tr><tr><td>Generative AI report (AI Overviews and AI Mode)</td><td>—</td><td>28 impressions, 0 clicks</td></tr><tr><td>Sites linking to me (Search Console Links report)</td><td>—</td><td>2</td></tr></tbody></table><p>A note on the audit score: on 30 December I moved to a stricter 45-item version of the checklist that adds AI measurement and new agent checks. On that tougher scale the site scores 77.0. That isn't a drop; the test got harder. In future updates I'll compare scores on the same version of the checklist.</p><p>The AI answers changed too. When I asked ChatGPT about me by name, it named me and cited my own site first. Google AI Mode used my About page as its first source. That is the part of AEO a small site can win quickly: <strong>being described correctly when someone already knows your name.</strong></p>"
+      "html": "<table><thead><tr><th>Measure</th><th>Start (10 Dec)</th><th>Now (30 Dec)</th></tr></thead><tbody><tr><td>AEO audit score</td><td>69.9</td><td>81.8 (16 Dec)</td></tr><tr><td>Pages indexed by Google</td><td>Not yet reported</td><td>68</td></tr><tr><td>Search clicks / impressions (Search Console)</td><td>0 / 0</td><td>9 / 294</td></tr><tr><td>Average position</td><td>—</td><td>10.7</td></tr><tr><td>Generative AI report (AI Overviews and AI Mode)</td><td>—</td><td>28 impressions, 0 clicks</td></tr><tr><td>Sites linking to it (Search Console Links report)</td><td>—</td><td>2</td></tr></tbody></table><p>A note on the audit score: on 30 December I moved to a stricter 45-item version of the checklist that adds AI measurement and new agent checks. On that tougher scale the site scores 77.0. That isn't a drop; the test got harder. In future updates I'll compare scores on the same version of the checklist.</p><p>The AI answers changed too. When I asked ChatGPT about the owner by name, it named them and cited the site itself first. Google AI Mode used the site's About page as its first source. That is the part of AEO a small site can win quickly: <strong>being described correctly when someone already knows your name.</strong></p>"
     },
     {
       "h": "What didn't work (yet)",
-      "html": "<p>Here is the honest part. For the broader questions, like <em>\"best AEO and GEO experts in Ahmedabad\"</em> or <em>\"where can I learn AEO and GEO for free\"</em>, neither ChatGPT nor Google AI Mode named me. And my guides still sit around the bottom of page one and page two in Google.</p><p>The reason is in that last row of the table: <strong>two</strong> sites link to me, and both are my own social profiles. Google is clear that its AI features use the same core ranking systems as normal search, so there is no separate AI trick that gets around weak authority (see Google's guide in the sources). Schema, llms.txt and clean code make a page <em>eligible</em>. Other websites vouching for it is what makes it <em>chosen</em>.</p><p>A second mistake I made: six of my essays were first published on LinkedIn and then copied here. When the same article lives on a much stronger domain, Google will usually rank that copy instead. From now on, new writing goes on my site first and LinkedIn gets a short version that links back.</p>"
+      "html": "<p>Here is the honest part. For the broader questions, like <em>\"best AEO and GEO experts in Ahmedabad\"</em> or <em>\"where can I learn AEO and GEO for free\"</em>, neither ChatGPT nor Google AI Mode named the site or its owner. And the guides still sit around the bottom of page one and page two in Google.</p><p>The reason is in that last row of the table: <strong>two</strong> sites link to it, and both are the owner's own social profiles. Google is clear that its AI features use the same core ranking systems as normal search, so there is no separate AI trick that gets around weak authority (see Google's guide in the sources). Schema, llms.txt and clean code make a page <em>eligible</em>. Other websites vouching for it is what makes it <em>chosen</em>.</p><p>A second mistake: six essays were first published on LinkedIn and then copied to the site. When the same article lives on a much stronger domain, Google will usually rank that copy instead. From now on, new writing goes on the site first and LinkedIn gets a short version that links back.</p>"
     },
     {
       "h": "What you can copy from this",
-      "html": "<ul><li><strong>Test before you fix.</strong> Run your brand name and your main topic through ChatGPT, Gemini and Google AI Mode, and write down who gets named and which pages get cited. Repeat the same prompts each month.</li><li><strong>Fix errors before adding features.</strong> One date-format problem was breaking schema on dozens of pages. Check the Rich Results Test and Search Console's enhancement reports first.</li><li><strong>Open the Links report.</strong> It shows how many sites link to you and which of your own pages you starve of internal links. Mine was an instant to-do list.</li><li><strong>Expect fast wins on your name, slow wins on your topic.</strong> Being described correctly took about two weeks. Ranking for competitive topics takes months and needs links and mentions from other sites.</li><li><strong>Measure AI traffic.</strong> Search Console's Generative AI report and an analytics setup that separates ChatGPT, Perplexity and Gemini visits tell you whether any of this matters for your business.</li></ul>"
+      "html": "<ul><li><strong>Test before you fix.</strong> Run your brand name and your main topic through ChatGPT, Gemini and Google AI Mode, and write down who gets named and which pages get cited. Repeat the same prompts each month.</li><li><strong>Fix errors before adding features.</strong> One date-format problem was breaking schema on dozens of pages. Check the Rich Results Test and Search Console's enhancement reports first.</li><li><strong>Open the Links report.</strong> It shows how many sites link to you and which of your own pages you starve of internal links. Here it was an instant to-do list.</li><li><strong>Expect fast wins on your name, slow wins on your topic.</strong> Being described correctly took about two weeks. Ranking for competitive topics takes months and needs links and mentions from other sites.</li><li><strong>Measure AI traffic.</strong> Search Console's Generative AI report and an analytics setup that separates ChatGPT, Perplexity and Gemini visits tell you whether any of this matters for your business.</li></ul>"
     },
     {
       "h": "What I'll do next, and when I'll report back",
-      "html": "<p>The site work is mostly done; the next 90 days are about authority. I'll publish original research and case studies here first, appear on podcasts and in industry articles, and answer real questions in communities where my guides genuinely help. I've also added Google Analytics so I can see visits from AI assistants separately.</p><p>I'll update this case study at 30, 60 and 90 days with the same table, the same prompts and the same honesty, including if the numbers don't move. If you want to run the same checks on your own site, start with the <a href=\"/tools/answer-readiness-checker/\">Answer-Readiness Checker</a> and the guide on <a href=\"/learn/seo-vs-aeo-vs-geo/\">SEO vs AEO vs GEO</a>.</p>"
+      "html": "<p>The on-site work is mostly done; the next 90 days are about authority. The plan is to publish original research and case studies on the site first, appear on podcasts and in industry articles, and answer real questions in communities where the guides genuinely help. Google Analytics is now set up to show visits from AI assistants separately.</p><p>I'll update this case study at 30, 60 and 90 days with the same table, the same prompts and the same honesty, including if the numbers don't move. If you want to run the same checks on your own site, start with the <a href=\"/tools/answer-readiness-checker/\">Answer-Readiness Checker</a> and the guide on <a href=\"/learn/seo-vs-aeo-vs-geo/\">SEO vs AEO vs GEO</a>.</p>"
     }
   ],
   "faqs": [
-    {"q": "How long does AEO take to show results?", "a": "On my own site, AI tools started describing me correctly within about two weeks of fixing my profiles and schema. Ranking for competitive topics is much slower, usually months, because it depends on links and mentions from other websites."},
-    {"q": "Did adding schema and llms.txt improve rankings?", "a": "Not on their own. Fixing schema errors made my pages valid and eligible for rich results, but my rankings are still limited by having very few sites linking to me. Google says AI features use the same core ranking systems as regular search."},
-    {"q": "What is the fastest AEO win for a small website?", "a": "Make sure your name, role and details are the same everywhere: your site, Google Business Profile and social profiles. AI tools repeat what they find, so consistent facts lead to correct answers about you."},
-    {"q": "How do I see AI search traffic in Search Console?", "a": "Open Performance, then Search results, and look for the Generative AI report, which shows impressions and clicks from AI Overviews and AI Mode. Pair it with analytics that separates visits from ChatGPT, Perplexity and Gemini."}
+    {
+      "q": "How long does AEO take to show results?",
+      "a": "In this case, AI tools started describing the owner correctly within about two weeks of fixing the profiles and schema. Ranking for competitive topics is much slower, usually months, because it depends on links and mentions from other websites."
+    },
+    {
+      "q": "Did adding schema and llms.txt improve rankings?",
+      "a": "Not on their own. Fixing schema errors made the pages valid and eligible for rich results, but rankings are still limited by having very few sites linking to the site. Google says AI features use the same core ranking systems as regular search."
+    },
+    {
+      "q": "What is the fastest AEO win for a small website?",
+      "a": "Make sure your name, role and details are the same everywhere: your site, Google Business Profile and social profiles. AI tools repeat what they find, so consistent facts lead to correct answers about you."
+    },
+    {
+      "q": "How do I see AI search traffic in Search Console?",
+      "a": "Open Performance, then Search results, and look for the Generative AI report, which shows impressions and clicks from AI Overviews and AI Mode. Pair it with analytics that separates visits from ChatGPT, Perplexity and Gemini."
+    }
   ],
   "sources": [
-    {"title": "Google Search Central: Optimizing your website for generative AI features on Google Search", "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"},
-    {"title": "Google Search Console Help: Links report", "url": "https://support.google.com/webmasters/answer/9049606"},
-    {"title": "Google Search Central: How to specify a canonical URL with rel=\"canonical\" and other methods", "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"},
-    {"title": "IndexNow documentation", "url": "https://www.indexnow.org/documentation"}
+    {
+      "title": "Google Search Central: Optimizing your website for generative AI features on Google Search",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "title": "Google Search Console Help: Links report",
+      "url": "https://support.google.com/webmasters/answer/9049606"
+    },
+    {
+      "title": "Google Search Central: How to specify a canonical URL with rel=\"canonical\" and other methods",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+    },
+    {
+      "title": "IndexNow documentation",
+      "url": "https://www.indexnow.org/documentation"
+    }
   ],
-  "related": ["/learn/seo-vs-aeo-vs-geo/", "/learn/what-is-aeo/", "/tools/answer-readiness-checker/", "/perspectives/brand-visible-in-ai-but-described-wrong/", "/perspectives/the-click-is-no-longer-the-scoreboard/"]
+  "related": [
+    "/learn/seo-vs-aeo-vs-geo/",
+    "/learn/what-is-aeo/",
+    "/tools/answer-readiness-checker/",
+    "/perspectives/brand-visible-in-ai-but-described-wrong/",
+    "/perspectives/the-click-is-no-longer-the-scoreboard/"
+  ]
 }
