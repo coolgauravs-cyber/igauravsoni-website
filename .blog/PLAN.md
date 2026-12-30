@@ -21,3 +21,12 @@ One post per week, published under /perspectives/<slug>/ with `python3 .blog/pub
 - 2–4 internal links in the body plus the `related` list.
 - If one of his YouTube videos covers the topic, link it.
 - After publishing: check the live URL loads, then request indexing in Search Console if a browser is available.
+
+## Content formats (from 30 Dec 2026)
+Every post must give a learner something they can use today. Three formats:
+
+1. **Case study** (every other Wednesday, 1,000–1,600 words, title starts "Case Study:"). Only real data: Gaurav's own sites and experiments (igauravsoni.com, his YouTube channel, his tools), or public, citable case studies from Google Search Central and named companies, clearly credited. Never invent a client, numbers or results. Structure: starting point → what was changed → results table (before/after with dates) → what didn't work → what you can copy → next check-in date. Update the "Case Study: 3 Weeks of AEO Work on My Own Website" post at 30/60/90 days (late Jan, late Feb, late Mar 2027) with fresh Search Console and AI-prompt numbers.
+2. **Quick SEO tip** (Monday and Thursday, 500–800 words, title starts "Quick SEO Tip:"). One task a reader can finish in under 30 minutes: the problem, exact steps (with where to click), how to check it worked, one common mistake. Cite the official doc. Rule of 1,200–1,800 words does NOT apply to tips; all other writing rules do.
+3. **Explainer / perspective** (the weekly posts above).
+
+Pick topics from real Search Console queries and questions people ask. Never repeat a topic already published; check /perspectives/ first.
