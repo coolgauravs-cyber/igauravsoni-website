@@ -1,0 +1,47 @@
+Website,Sector,Names any AI crawler,GPTBot,OAI-SearchBot,ClaudeBot,PerplexityBot,Google-Extended,Has llms.txt,Checked
+ajio.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+bigbasket.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+croma.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+firstcry.com,E-commerce,Yes,Blocked,Allowed,Blocked,Not named,Not named,Yes,2026-12-30
+flipkart.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+indiamart.com,E-commerce,Yes,Allowed,Allowed,Blocked,Not named,Allowed,Yes,2026-12-30
+jiomart.com,E-commerce,Yes,Some folders blocked,Some folders blocked,Some folders blocked,Some folders blocked,Some folders blocked,Yes,2026-12-30
+lenskart.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+meesho.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+myntra.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+nykaa.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+reliancedigital.in,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+snapdeal.com,E-commerce,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+tatacliq.com,E-commerce,Yes,Allowed,Allowed,Allowed,Allowed,Not named,No,2026-12-30
+bankbazaar.com,Banking & finance,Yes,Allowed,Not named,Allowed,Allowed,Not named,Yes,2026-12-30
+groww.in,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+hdfc.bank.in,Banking & finance,Yes,Allowed,Allowed,Allowed,Allowed,Not named,Yes,2026-12-30
+icici.bank.in,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+kotak.bank.in,Banking & finance,Yes,Allowed,Allowed,Allowed,Allowed,Not named,Yes,2026-12-30
+paytm.com,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+phonepe.com,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+policybazaar.com,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+zerodha.com,Banking & finance,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+cleartrip.com,Travel,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+goibibo.com,Travel,Yes,Allowed,Not named,Not named,Allowed,Some folders blocked,Yes,2026-12-30
+makemytrip.com,Travel,Yes,Some folders blocked,Not named,Not named,Some folders blocked,Some folders blocked,Yes,2026-12-30
+oyorooms.com,Travel,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+in.bookmyshow.com,Food & local,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+justdial.com,Food & local,Yes,Blocked,Allowed,Blocked,Allowed,Allowed,Yes,2026-12-30
+swiggy.com,Food & local,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+urbancompany.com,Food & local,Yes,Some folders blocked,Some folders blocked,Some folders blocked,Some folders blocked,Some folders blocked,No,2026-12-30
+zomato.com,Food & local,Yes,Blocked,Blocked,Blocked,Blocked,Blocked,Yes,2026-12-30
+byjus.com,Jobs & education,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+naukri.com,Jobs & education,Yes,Blocked,Allow-list only,Blocked,Allow-list only,Not named,Yes,2026-12-30
+shiksha.com,Jobs & education,Yes,Some folders blocked,Not named,Some folders blocked,Some folders blocked,Some folders blocked,No,2026-12-30
+unacademy.com,Jobs & education,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+upgrad.com,Jobs & education,Yes,Some folders blocked,Not named,Not named,Some folders blocked,Some folders blocked,Yes,2026-12-30
+1mg.com,Health,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+pharmeasy.in,Health,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+practo.com,Health,No,Not named,Not named,Not named,Not named,Not named,No,2026-12-30
+99acres.com,Property & classifieds,Yes,Blocked,Not named,Not named,Not named,Not named,Yes,2026-12-30
+olx.in,Property & classifieds,Yes,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+cardekho.com,Autos,Yes,Allowed,Allowed,Allowed,Allowed,Allowed,Yes,2026-12-30
+carwale.com,Autos,No,Not named,Not named,Not named,Not named,Not named,Yes,2026-12-30
+airtel.in,Telecom,Yes,Allowed,Not named,Allowed,Allowed,Allowed,Yes,2026-12-30
+jio.com,Telecom,Yes,Allowed,Not named,Allowed,Allowed,Allowed,Yes,2026-12-30
