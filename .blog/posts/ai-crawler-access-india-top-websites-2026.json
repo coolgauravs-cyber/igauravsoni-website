@@ -1,7 +1,7 @@
 {
  "slug": "ai-crawler-access-india-top-websites-2026",
  "title": "AI Crawler Access on India's Top 46 Websites (2026)",
- "h1": "How India's Top 46 Websites Treat AI Crawlers: GPTBot, ClaudeBot, Perplexity and llms.txt (December 2026 Study)",
+ "h1": "How India's Top 46 Websites Treat AI Crawlers: GPTBot, ClaudeBot, Perplexity and llms.txt (2026 Study)",
  "description": "Original study of robots.txt and llms.txt on 46 top Indian websites: 57% never name an AI crawler, 59% have llms.txt, only Zomato blocks AI search.",
  "summary": "I checked the robots.txt and llms.txt files of 46 of India's biggest consumer and business websites on 30 December 2026. 26 of them (57%) never mention an AI crawler by name, 27 (59%) publish an llms.txt file, 5 block OpenAI's GPTBot, and only one, Zomato, blocks AI search bots from its whole site.",
  "date": "2026-12-31",
