@@ -1,0 +1,52 @@
+{
+  "slug": "fix-schema-errors-rich-results-test",
+  "title": "Quick SEO Tip: Fix Schema Errors in Under 30 Minutes",
+  "h1": "Quick SEO Tip: Find and Fix Schema Errors with the Rich Results Test",
+  "description": "A 30-minute routine to find structured data errors in Search Console, fix them in the Rich Results Test, and validate the fix so your pages stay eligible.",
+  "summary": "Open Search Console's Enhancements reports, pick the issue under \"Why items are invalid\", reproduce it in the Rich Results Test, fix the markup (usually in one template), confirm with URL Inspection's Test live URL, then click Validate fix.",
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "h": "The problem: broken schema you never see",
+      "html": "<p>Structured data fails quietly. A theme update drops a field, someone pastes JSON-LD with a stray comma, or a plugin outputs a price in the wrong format. The page still looks fine to visitors, so nobody notices.</p><p>Google notices. In Search Console, an item with at least one <strong>critical issue</strong> is marked <strong>Invalid</strong>, and Google says that keeps it from appearing as a rich result. Non-critical issues only affect how the result looks. Clean markup also helps machines read your page correctly, which matters more now that AI answers lean on the same signals. I check this once a month on every site I look after, and it rarely takes more than half an hour.</p>"
+    },
+    {
+      "h": "Step 1: Find the errors in Search Console (5 minutes)",
+      "html": "<ol><li>Open Search Console and choose your property.</li><li>In the left menu, open the <strong>Enhancements</strong> section. You will see one report per rich result type Google found on your site (Breadcrumbs, FAQ, Review snippets, Videos and so on). Product snippets and merchant listings sit under <strong>Shopping</strong> instead.</li><li>Open a report and scroll to <strong>Why items are invalid</strong>. These are the critical issues. <strong>Improve item appearance</strong> lists the non-critical ones.</li><li>Click an issue to see the affected URLs. Copy two or three of them.</li><li>Also check <strong>Unparsable structured data</strong> if it appears. That report catches syntax errors where Google could not even tell what type of item you meant.</li></ol><p>Work on one issue at a time, starting with the one affecting the most pages.</p>"
+    },
+    {
+      "h": "Step 2: Reproduce and fix it (15 minutes)",
+      "html": "<ol><li>Go to the <strong>Rich Results Test</strong> and paste one of the affected URLs. It crawls as a smartphone by default.</li><li>Under <strong>Detected items</strong>, expand the item with the red error. Click the error description and the code explorer jumps to the exact line in the rendered source.</li><li>Fix the markup at its source. If every affected URL shares a template (all product pages, all blog posts), fix the template once rather than page by page.</li><li>Before you publish, switch the test to <strong>Code</strong>, paste your corrected JSON-LD and rerun it until the error is gone. You can do this as often as you like.</li></ol><p>If you are rebuilding a block from scratch, my free <a href=\"/tools/schema-markup-generator/\">Schema Markup Generator</a> gives you clean JSON-LD to start from. Then test it the same way.</p>"
+    },
+    {
+      "h": "Step 3: Check it worked (10 minutes)",
+      "html": "<ol><li>Once the fix is live, open <strong>URL Inspection</strong> in Search Console, paste an affected URL and click <strong>Test live URL</strong>. The structured data section should show the item as valid.</li><li>Go back to the issue's details page in the Enhancements report and click <strong>Validate fix</strong>.</li><li>Google checks a sample of pages first, then the rest. Search Console Help says this can take two weeks or more, depending on how often your pages are crawled. Track it on the same page: the state moves from Started to Looking good to Passed.</li></ol><p>If it says <strong>Failed</strong>, open the list of failed URLs, fix those, and start validation again once the current cycle ends.</p>"
+    },
+    {
+      "h": "The common mistake: fixing the test, not the page",
+      "html": "<p>The mistake I see most is testing a corrected snippet in Code mode, seeing green, and assuming the job is done. The live page still serves the old markup because of a cache, a CDN, or because the fix went into one page instead of the template. Always confirm with Test live URL on a real affected page before you click Validate fix.</p><p>Two smaller traps: the Rich Results Test respects robots.txt, so a blocked page or script will not test properly; and comments inside JSON-LD are not allowed by the standard, so remove them even though the tool ignores them. Also remember that valid markup makes a page eligible, not guaranteed, for a rich result. If you want a wider check of how answer-ready a page is, run it through the <a href=\"/tools/answer-readiness-checker/\">Answer-Readiness Checker</a>, and read <a href=\"/learn/what-is-aeo/\">what AEO is</a> for why structure matters beyond Google.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between an error and a warning in the Rich Results Test?",
+      "a": "Errors are critical issues that make an item invalid, so it cannot appear as a rich result. Warnings are non-critical: the item stays valid, but adding the missing recommended fields can improve how it looks."
+    },
+    {
+      "q": "How long does Validate fix take in Search Console?",
+      "a": "Google says validation can take two weeks or more, depending on how often your affected pages are crawled. Google checks a sample first, and you can follow progress on the issue details page."
+    },
+    {
+      "q": "My markup is valid. Why is there still no rich result?",
+      "a": "Valid structured data makes a page eligible, not guaranteed. Google decides whether to show a rich result, and some types are limited to certain kinds of sites. Keep the markup accurate and matching the visible content."
+    }
+  ],
+  "sources": [
+    {"title": "Fix structured data issues in Search Console (Search Console Help)", "url": "https://support.google.com/webmasters/answer/13300208?hl=en"},
+    {"title": "Rich result report overview (Search Console Help)", "url": "https://support.google.com/webmasters/answer/7552505?hl=en"},
+    {"title": "Rich Results Test (Search Console Help)", "url": "https://support.google.com/webmasters/answer/7445569?hl=en"},
+    {"title": "Unparsable structured data report (Search Console Help)", "url": "https://support.google.com/webmasters/answer/9166415?hl=en"}
+  ],
+  "related": ["/tools/schema-markup-generator/", "/tools/answer-readiness-checker/", "/learn/what-is-aeo/"],
+  "tags": ["Quick SEO tip", "Structured data", "Schema markup", "Rich Results Test", "Search Console"]
+}
